@@ -1,0 +1,63 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "v001",
+  "position": {
+    "x": 12,
+    "y": 2,
+    "z": 0,
+    "height": 58,
+    "width": 900
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Finanças pessoais · dados fictícios",
+                    "textStyle": {
+                      "fontSize": "22pt",
+                      "color": "#F1EDFC",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Bradesco · Nubank · Crefisa · RecargaPay  ·  jan a dez de 2025  ·  dados fictícios gerados para portfólio",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#8174AE"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

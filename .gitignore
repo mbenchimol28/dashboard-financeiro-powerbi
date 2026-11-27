@@ -1,0 +1,5 @@
+**/.pbi/
+*.abf
+localSettings.json
+__pycache__/
+PASSO-A-PASSO.md

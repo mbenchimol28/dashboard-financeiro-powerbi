@@ -1,0 +1,47 @@
+table dContas
+	lineageTag: e9fe08ad-19b2-4d16-ad68-4ed3e171e229
+
+	column conta
+		dataType: string
+		lineageTag: 1e9c39d4-2e51-4ddb-8ef7-5bb063ff8bd4
+		summarizeBy: none
+		sourceColumn: conta
+
+	column tipo
+		dataType: string
+		lineageTag: 32063fe1-bcd6-441d-9c54-ddc497b388cb
+		summarizeBy: none
+		sourceColumn: tipo
+
+	column saldo_inicial
+		dataType: double
+		formatString: R$ #,0.00
+		lineageTag: c5ff3709-98db-4914-ba14-1deec4798f4d
+		summarizeBy: sum
+		sourceColumn: saldo_inicial
+
+	column saldo_final
+		dataType: double
+		formatString: R$ #,0.00
+		lineageTag: 57195079-2383-43e4-b44a-93a170814fa6
+		summarizeBy: sum
+		sourceColumn: saldo_final
+
+	column limite
+		dataType: double
+		formatString: R$ #,0.00
+		lineageTag: f6903f01-307b-4a51-8297-eac3a4695149
+		summarizeBy: sum
+		sourceColumn: limite
+
+	partition dContas = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "dContas.csv"), [Delimiter = ";", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cab = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    Vazios = Table.ReplaceValue(Cab, "", null, Replacer.ReplaceValue, {"saldo_inicial", "saldo_final", "limite"}),
+				    Tipos = Table.TransformColumnTypes(Vazios, {{"saldo_inicial", type number}, {"saldo_final", type number}, {"limite", type number}}, "en-US")
+				in
+				    Tipos
+

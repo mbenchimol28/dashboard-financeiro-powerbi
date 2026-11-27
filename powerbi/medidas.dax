@@ -1,0 +1,34 @@
+// Medidas DAX para fTransacoes (cole em "Nova medida", uma por vez)
+// Modelo: fTransacoes[conta] -> dContas[conta]; fTransacoes[data] -> dCalendario[Data]
+
+Receitas = CALCULATE ( SUM ( fTransacoes[valor] ), fTransacoes[tipo] = "Receita" )
+
+Despesas = - CALCULATE ( SUM ( fTransacoes[valor] ), fTransacoes[tipo] IN { "Despesa", "Estorno" } )
+
+Resultado = [Receitas] - [Despesas]
+
+Taxa de Poupança = DIVIDE ( [Resultado], [Receitas] )
+
+Qtd Despesas = CALCULATE ( COUNTROWS ( fTransacoes ), fTransacoes[tipo] = "Despesa" )
+
+Ticket Médio = DIVIDE ( [Despesas], [Qtd Despesas] )
+
+Gasto no Cartão = CALCULATE ( [Despesas], fTransacoes[tipo_conta] = "Cartão de crédito" )
+
+% Cartão = DIVIDE ( [Gasto no Cartão], [Despesas] )
+
+% da Categoria = DIVIDE ( [Despesas], CALCULATE ( [Despesas], ALL ( fTransacoes[categoria] ) ) )
+
+Saldo Acumulado =
+VAR d = MAX ( dCalendario[Date] )
+VAR ini = SUM ( dContas[saldo_inicial] )
+RETURN
+    IF ( d < DATE ( 2024, 12, 31 ) || d > DATE ( 2025, 12, 31 ) || ISBLANK ( ini ), BLANK (),
+        ini + CALCULATE ( SUM ( fTransacoes[valor] ),
+            REMOVEFILTERS ( fTransacoes[Mês], fTransacoes[MesOrdem], fTransacoes[competencia], fTransacoes[categoria], fTransacoes[tipo], fTransacoes[estabelecimento] ),
+            REMOVEFILTERS ( dCalendario ), dCalendario[Date] <= d, fTransacoes[tipo_conta] = "Conta corrente" ) + 0 )
+
+Uso do Limite = DIVIDE ( SUM ( fFaturas[total] ), CALCULATE ( SUM ( dContas[limite] ), TREATAS ( VALUES ( fFaturas[cartao] ), dContas[conta] ) ) )
+
+// Tabela calculada (Modelagem > Nova tabela):
+// dCalendario = CALENDAR ( DATE ( 2025, 1, 1 ), DATE ( 2026, 1, 31 ) )

@@ -1,0 +1,22 @@
+model Model
+	culture: pt-BR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: pt-BR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["fTransacoes","fFaturas","dContas","PastaDados"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table fTransacoes
+ref table fFaturas
+ref table dContas
+ref table dCalendario
+ref table DateTableTemplate_37386208-0752-43f4-bf9b-e601e741846c
+ref table LocalDateTable_bbf73668-7935-41b4-ad4b-3f2cdee4c051
+ref table LocalDateTable_b475a0bb-7d9e-419c-b004-86436e6f3ff8
+

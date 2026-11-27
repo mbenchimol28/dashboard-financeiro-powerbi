@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "FinancasMichel"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "fba6e460-dbb2-447f-b129-9a54509bac07"
+  }
+}

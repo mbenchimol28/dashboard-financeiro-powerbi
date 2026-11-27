@@ -1,0 +1,61 @@
+table fFaturas
+	lineageTag: 1752cae3-8807-4530-8f78-984395a72f55
+
+	column cartao
+		dataType: string
+		lineageTag: 527f286f-ae93-4db3-bd71-1484c7240190
+		summarizeBy: none
+		sourceColumn: cartao
+
+	column competencia
+		dataType: string
+		lineageTag: 24ebc8be-9ed9-4a30-8f5a-47b461311edb
+		summarizeBy: none
+		sourceColumn: competencia
+
+	column vencimento
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: a046a39c-68eb-4016-b457-bb04877d7345
+		summarizeBy: none
+		sourceColumn: vencimento
+
+		variation Variação
+			isDefault
+			relationship: fb24621c-11e6-45e3-8810-ff76cae2ab9b
+			defaultHierarchy: LocalDateTable_bbf73668-7935-41b4-ad4b-3f2cdee4c051.'Hierarquia de datas'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column total
+		dataType: double
+		formatString: R$ #,0.00
+		lineageTag: 2ffb846c-5538-46fc-949d-36daebe3e3f7
+		summarizeBy: sum
+		sourceColumn: total
+
+	column minimo
+		dataType: double
+		formatString: R$ #,0.00
+		lineageTag: fc8b0a2c-41c0-48a9-bd37-de68e548d82b
+		summarizeBy: sum
+		sourceColumn: minimo
+
+	column pago
+		dataType: double
+		formatString: R$ #,0.00
+		lineageTag: 897c4136-0bd9-4289-9d4e-df2436706805
+		summarizeBy: sum
+		sourceColumn: pago
+
+	partition fFaturas = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "fFaturas.csv"), [Delimiter = ";", Columns = 6, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cab = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    Vazios = Table.ReplaceValue(Cab, "", null, Replacer.ReplaceValue, {"minimo", "pago", "total"}),
+				    Tipos = Table.TransformColumnTypes(Vazios, {{"vencimento", type date}, {"total", type number}, {"minimo", type number}, {"pago", type number}}, "en-US")
+				in
+				    Tipos
+

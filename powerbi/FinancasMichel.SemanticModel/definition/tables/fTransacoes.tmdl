@@ -1,0 +1,259 @@
+table fTransacoes
+	lineageTag: c66aaade-aa80-42f2-bde2-540a879a5211
+
+	measure Receitas = CALCULATE ( SUM ( fTransacoes[valor] ), fTransacoes[tipo] = "Receita" )
+		formatString: R$ #,0.00
+		lineageTag: 25318e31-45d7-413c-8cb4-b63a0f0c0f34
+
+	measure Despesas = - CALCULATE ( SUM ( fTransacoes[valor] ), fTransacoes[tipo] IN { "Despesa", "Estorno" } )
+		formatString: R$ #,0.00
+		lineageTag: bbd26525-929d-41f4-a7af-7a1d760efbcd
+
+	measure Resultado = [Receitas] - [Despesas]
+		formatString: R$ #,0.00
+		lineageTag: 4a90e711-dd1c-4040-a9c9-7be53370acdd
+
+	measure 'Taxa de Poupança' = DIVIDE ( [Resultado], [Receitas] )
+		formatString: 0.0%
+		lineageTag: b0e9a41a-164d-448b-abdc-96a3f96748b8
+
+	measure 'Qtd Despesas' = CALCULATE ( COUNTROWS ( fTransacoes ), fTransacoes[tipo] = "Despesa" )
+		formatString: 0
+		lineageTag: 2794f9cf-b82a-46fb-a50d-b7634f362daf
+
+	measure 'Ticket Médio' = DIVIDE ( [Despesas], [Qtd Despesas] )
+		formatString: R$ #,0.00
+		lineageTag: c9f302b5-0ce8-460f-8839-67391c4d2bcb
+
+	measure 'Gasto no Cartão' = CALCULATE ( [Despesas], fTransacoes[tipo_conta] = "Cartão de crédito" )
+		formatString: R$ #,0.00
+		lineageTag: 4eb2afe4-22a4-4fed-b529-3604a294698e
+
+	measure '% no Cartão' = DIVIDE ( [Gasto no Cartão], [Despesas] )
+		formatString: 0.0%
+		lineageTag: 7f3ef3d5-c076-4f3b-8c4a-4aafa3ac1e1c
+
+	measure '% da Categoria' = DIVIDE ( [Despesas], CALCULATE ( [Despesas], REMOVEFILTERS ( fTransacoes[categoria] ) ) )
+		formatString: 0.0%
+		lineageTag: fb151b14-fe61-4f26-b7ca-058fb65f64c9
+
+	measure 'Saldo em Conta Hoje' = SUM ( dContas[saldo_final] )
+		formatString: R$ #,0.00
+		lineageTag: 6dcceb97-62c4-4326-935b-97536f926a85
+
+	measure 'Saldo Acumulado' =
+			VAR d = MAX ( dCalendario[Date] )
+			VAR ini = SUM ( dContas[saldo_inicial] )
+			RETURN
+			    IF (
+			        d < DATE ( 2024, 12, 31 ) || d > DATE ( 2025, 12, 31 ) || ISBLANK ( ini ),
+			        BLANK (),
+			        ini + CALCULATE ( SUM ( fTransacoes[valor] ), REMOVEFILTERS ( fTransacoes[Mês], fTransacoes[MesOrdem], fTransacoes[competencia], fTransacoes[categoria], fTransacoes[tipo], fTransacoes[estabelecimento] ), REMOVEFILTERS ( dCalendario ), dCalendario[Date] <= d, fTransacoes[tipo_conta] = "Conta corrente" ) + 0
+			    )
+		formatString: R$ #,0.00
+		lineageTag: 42155d05-6dab-468f-b651-22b3e4008e67
+
+	measure Lançamentos = COUNTROWS ( fTransacoes )
+		formatString: 0
+		lineageTag: 11d6c651-515b-4785-96a1-051f69b69577
+
+	measure 'Fluxo Líquido' = CALCULATE ( SUM ( fTransacoes[valor] ), fTransacoes[tipo] IN { "Receita", "Despesa", "Estorno" } )
+		formatString: R$ #,0.00
+		lineageTag: 8b5bb4fd-a96d-40ba-9f84-fac0e6211182
+
+	measure 'Custos Fixos' = CALCULATE ( [Despesas], fTransacoes[natureza] = "Fixo" )
+		formatString: R$ #,0.00
+		lineageTag: 8a5f3507-bf0c-481f-b129-7decf5c88954
+
+	measure '% Custos Fixos' = DIVIDE ( [Custos Fixos], [Despesas] )
+		formatString: 0.0%
+		lineageTag: a15fbb9f-32b8-459c-920f-6b5c623e89f2
+
+	measure 'Dias no Período' =
+			VAR m = SELECTEDVALUE ( fTransacoes[MesOrdem] )
+			RETURN SWITCH ( TRUE (), ISBLANK ( m ), 365, DAY ( EOMONTH ( DATE ( INT ( m / 100 ), MOD ( m, 100 ), 1 ), 0 ) ) )
+		formatString: 0
+		lineageTag: a1767c94-12cc-465a-a24d-a04d87dcb839
+
+	measure 'Gasto Médio por Dia' = DIVIDE ( [Despesas], [Dias no Período] )
+		formatString: R$ #,0.00
+		lineageTag: 0df511e7-3eef-4d4a-bae1-9ebe3f11e890
+
+	measure 'Tarifas e Juros' = CALCULATE ( [Despesas], fTransacoes[categoria] = "Tarifas e juros" )
+		formatString: R$ #,0.00
+		lineageTag: 6ee7a3f6-11e4-4b5b-832b-fc3ccab01ec1
+
+	measure 'Despesas Mês Anterior' =
+			VAR m = SELECTEDVALUE ( fTransacoes[MesOrdem] )
+			VAR p = IF ( MOD ( m, 100 ) = 1, m - 89, m - 1 )
+			RETURN IF ( ISBLANK ( m ), BLANK (), CALCULATE ( [Despesas], REMOVEFILTERS ( fTransacoes[Mês], fTransacoes[MesOrdem], fTransacoes[competencia] ), fTransacoes[MesOrdem] = p ) )
+		formatString: R$ #,0.00
+		lineageTag: 17fefc24-0d1c-4946-bdd2-d505dbfa6832
+
+	measure 'Receitas Mês Anterior' =
+			VAR m = SELECTEDVALUE ( fTransacoes[MesOrdem] )
+			VAR p = IF ( MOD ( m, 100 ) = 1, m - 89, m - 1 )
+			RETURN IF ( ISBLANK ( m ), BLANK (), CALCULATE ( [Receitas], REMOVEFILTERS ( fTransacoes[Mês], fTransacoes[MesOrdem], fTransacoes[competencia] ), fTransacoes[MesOrdem] = p ) )
+		formatString: R$ #,0.00
+		lineageTag: 5f3665b6-5011-459e-bf06-2b15abe82016
+
+	measure 'Var. Despesas vs Mês Anterior' = DIVIDE ( [Despesas] - [Despesas Mês Anterior], [Despesas Mês Anterior] )
+		formatString: +0.0%;-0.0%;0.0%
+		lineageTag: b5929139-657a-4393-a45e-8e2aaab2b637
+
+	measure 'Var. Receitas vs Mês Anterior' = DIVIDE ( [Receitas] - [Receitas Mês Anterior], [Receitas Mês Anterior] )
+		formatString: +0.0%;-0.0%;0.0%
+		lineageTag: 69026c62-7466-4d7a-9c6c-34b7e1192817
+
+	measure 'Meses com Gasto' = CALCULATE ( DISTINCTCOUNT ( fTransacoes[competencia] ), fTransacoes[tipo] = "Despesa" )
+		formatString: 0
+		lineageTag: 55fb44b2-c910-4ca2-b8d2-14ecd87bd4c1
+
+	measure 'Média por Mês' = IF ( CALCULATE ( DISTINCTCOUNT ( fTransacoes[competencia] ), fTransacoes[tipo] = "Despesa", REMOVEFILTERS ( fTransacoes[Mês], fTransacoes[MesOrdem], fTransacoes[competencia] ) ) >= 2, DIVIDE ( [Despesas], [Meses com Gasto] ) )
+		formatString: R$ #,0.00
+		lineageTag: a7f39974-2520-4898-8745-fea70af0d948
+
+	measure 'Custo Recorrente por Mês' = SUMX ( VALUES ( fTransacoes[estabelecimento] ), [Média por Mês] )
+		formatString: R$ #,0.00
+		lineageTag: 04deea2f-77c7-4dd7-a898-f37779897d2b
+
+	measure 'Limite do Cartão' = CALCULATE ( SUM ( dContas[limite] ), TREATAS ( VALUES ( fFaturas[cartao] ), dContas[conta] ) )
+		formatString: R$ #,0.00
+		lineageTag: 4713913a-bffd-467b-9688-af51d29b11c6
+
+	measure 'Maior Uso do Limite' = MAXX ( VALUES ( fFaturas[cartao] ), CALCULATE ( MAXX ( VALUES ( fFaturas[competencia] ), [Uso do Limite] ) ) )
+		formatString: 0.0%
+		lineageTag: 9d20641b-d19d-4fee-9f0f-be2fce36d9e4
+
+	measure 'Total Fatura' = SUM ( fFaturas[total] )
+		formatString: R$ #,0.00
+		lineageTag: 4bc52e25-d6ad-4cd9-ae53-04003e04a0a8
+
+	measure 'Uso do Limite' = DIVIDE ( SUM ( fFaturas[total] ), CALCULATE ( SUM ( dContas[limite] ), TREATAS ( VALUES ( fFaturas[cartao] ), dContas[conta] ) ) )
+		formatString: 0.0%
+		lineageTag: ec98aa6b-8f24-4872-9a88-491977a2002d
+
+	column id
+		dataType: string
+		isHidden
+		lineageTag: 08ce22b4-b1fb-4aa8-a3f4-e8d7dec75cff
+		summarizeBy: none
+		sourceColumn: id
+
+	column data
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 22d3b977-1df5-4974-8755-17bf39141832
+		summarizeBy: none
+		sourceColumn: data
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column competencia
+		dataType: string
+		isHidden
+		lineageTag: a99d00b1-a2d0-4955-87b0-b54ea25d16ed
+		summarizeBy: none
+		sourceColumn: competencia
+
+	column conta
+		dataType: string
+		lineageTag: fef365c3-3753-4b41-ba7e-532abe29a774
+		summarizeBy: none
+		sourceColumn: conta
+
+	column tipo_conta
+		dataType: string
+		lineageTag: 3dd82ce5-17b0-46f9-b40c-0ae033229ac8
+		summarizeBy: none
+		sourceColumn: tipo_conta
+
+	column descricao
+		dataType: string
+		lineageTag: 635aea1b-c5ea-4fcf-944b-0d3c1ec7c5e4
+		summarizeBy: none
+		sourceColumn: descricao
+
+	column estabelecimento
+		dataType: string
+		lineageTag: cc453987-8f23-44dc-9455-db3310ed9c31
+		summarizeBy: none
+		sourceColumn: estabelecimento
+
+	column tipo
+		dataType: string
+		lineageTag: 1ea3f8dd-cc9c-4ec3-83dd-0bcb6b6a3fcc
+		summarizeBy: none
+		sourceColumn: tipo
+
+	column categoria
+		dataType: string
+		lineageTag: 8e2604af-48df-4f5a-885d-57100edf2d54
+		summarizeBy: none
+		sourceColumn: categoria
+
+	column valor
+		dataType: double
+		formatString: R$ #,0.00
+		lineageTag: bf1a6721-8f97-4e73-87df-7260d5dba47c
+		summarizeBy: sum
+		sourceColumn: valor
+
+	column grupo
+		dataType: string
+		lineageTag: 60ece54d-304b-4c5f-b728-7d77226d378b
+		summarizeBy: none
+		sourceColumn: grupo
+
+	column natureza
+		dataType: string
+		lineageTag: d6f54982-6fca-4a16-abcc-6259082871ff
+		summarizeBy: none
+		sourceColumn: natureza
+
+	column meio
+		dataType: string
+		lineageTag: 980cd59b-65a8-498c-bda2-1519cc91a069
+		summarizeBy: none
+		sourceColumn: meio
+
+	column recorrente
+		dataType: string
+		lineageTag: a8c13e73-3108-42b3-b2b5-4ffef1292ce9
+		summarizeBy: none
+		sourceColumn: recorrente
+
+	column fluxo
+		dataType: string
+		lineageTag: a288955d-8762-4080-aff8-1a9313fa6884
+		summarizeBy: none
+		sourceColumn: fluxo
+
+	column Mês
+		dataType: string
+		lineageTag: 3a54ecca-353c-4e27-8d2e-874765852ee4
+		summarizeBy: none
+		sourceColumn: Mês
+		sortByColumn: MesOrdem
+
+	column MesOrdem
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ac17f70c-0ed5-4e24-9f05-e8abd22b207a
+		summarizeBy: none
+		sourceColumn: MesOrdem
+
+	partition fTransacoes = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "fTransacoes.csv"), [Delimiter = ";", Columns = 14, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Cab = Table.PromoteHeaders(Fonte, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Cab, {{"data", type date}, {"valor", type number}}, "en-US"),
+				    Mes = Table.AddColumn(Tipos, "Mês", each Date.ToText(Date.FromText([competencia] & "-01", "en-US"), "MMM/yy", "pt-BR"), type text),
+				    Ordem = Table.AddColumn(Mes, "MesOrdem", each Number.FromText(Text.Remove([competencia], "-")), Int64.Type),
+				    Fluxo = Table.AddColumn(Ordem, "fluxo", each if [tipo] = "Receita" then "Receitas" else if [grupo] = "" then "(fora do fluxo)" else [grupo], type text)
+				in
+				    Fluxo
+

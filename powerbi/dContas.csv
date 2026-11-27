@@ -1,0 +1,5 @@
+﻿conta;tipo;saldo_inicial;saldo_final;limite
+Bradesco;Conta corrente;1200.0;6683.28;
+Nubank;Conta corrente;700.0;2271.21;
+Crefisa;Cartão de crédito;;;1800.0
+RecargaPay;Cartão de crédito;;;300.0

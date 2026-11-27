@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "FinancasMichel"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f2286819-cf31-4137-8aaf-3aedc3ba39a0"
+  }
+}

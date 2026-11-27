@@ -1,0 +1,22 @@
+relationship r_tx_cal
+	fromColumn: fTransacoes.data
+	toColumn: dCalendario.Date
+
+relationship r_tx_conta
+	fromColumn: fTransacoes.conta
+	toColumn: dContas.conta
+
+relationship r_fat_conta
+	fromColumn: fFaturas.cartao
+	toColumn: dContas.conta
+
+relationship fb24621c-11e6-45e3-8810-ff76cae2ab9b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fFaturas.vencimento
+	toColumn: LocalDateTable_bbf73668-7935-41b4-ad4b-3f2cdee4c051.Date
+
+relationship 653138d1-2ca5-4a49-864f-baec0bcdc06e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dCalendario.Date
+	toColumn: LocalDateTable_b475a0bb-7d9e-419c-b004-86436e6f3ff8.Date
+

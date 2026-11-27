@@ -1,0 +1,23 @@
+{
+  "name": "Finanças Roxo Escuro",
+  "dataColors": ["#9F7AEA", "#0E9C8C", "#C08400", "#E8559F", "#7C6BB0", "#5EEAD4", "#FBBF24", "#F9A8D4"],
+  "background": "#0E0A1C",
+  "foreground": "#EEEAFB",
+  "tableAccent": "#9F7AEA",
+  "good": "#34D399",
+  "neutral": "#FBBF24",
+  "bad": "#FB7185",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#171229" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#2C2450" } }, "radius": 14 }],
+        "title": [{ "fontColor": { "solid": { "color": "#EEEAFB" } }, "fontSize": 12 }],
+        "categoryAxis": [{ "labelColor": { "solid": { "color": "#8478B0" } }, "gridlineColor": { "solid": { "color": "#231C3D" } } }],
+        "valueAxis": [{ "labelColor": { "solid": { "color": "#8478B0" } }, "gridlineColor": { "solid": { "color": "#231C3D" } } }],
+        "legend": [{ "labelColor": { "solid": { "color": "#B3A8D9" } } }]
+      }
+    },
+    "page": { "*": { "background": [{ "color": { "solid": { "color": "#0E0A1C" } }, "transparency": 0 }] } }
+  }
+}

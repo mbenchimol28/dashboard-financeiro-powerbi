@@ -1,0 +1,20 @@
+table dCalendario
+	lineageTag: 2fb37b1b-3efb-4fa1-be67-5d2bff03b78b
+
+	column Date
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 3ea94df3-e58d-4b4c-91c9-b971ecd667cd
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		variation Variação
+			isDefault
+			relationship: 653138d1-2ca5-4a49-864f-baec0bcdc06e
+			defaultHierarchy: LocalDateTable_b475a0bb-7d9e-419c-b004-86436e6f3ff8.'Hierarquia de datas'
+
+	partition dCalendario = calculated
+		mode: import
+		source = CALENDAR ( DATE ( 2025, 1, 1 ), DATE ( 2026, 1, 31 ) )
+

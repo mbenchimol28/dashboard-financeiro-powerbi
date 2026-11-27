@@ -1,0 +1,528 @@
+﻿id;data;competencia;conta;tipo_conta;descricao;estabelecimento;tipo;categoria;valor;grupo;natureza;meio;recorrente
+accbf6b2c4f8;2025-01-01;2025-01;Crefisa;Cartão de crédito;Atacadão do Bairro;Atacadão do Bairro;Despesa;Mercado;-274.87;Essenciais;Variável;Cartão de crédito;Sim
+cdae7cb9444b;2025-01-03;2025-01;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-39.25;Essenciais;Variável;Débito;Sim
+35cf47b3689f;2025-01-03;2025-01;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-40.1;Estilo de vida;Variável;Pix;Sim
+4e56b6d57c09;2025-01-04;2025-01;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-29.18;Essenciais;Variável;Pix;Sim
+5e29bed3f1da;2025-01-05;2025-01;Bradesco;Conta corrente;Salário Empresa Exemplo;Empresa Exemplo;Receita;Salário;4800;;;Pix;Não
+0786cb6b4c06;2025-01-05;2025-01;Nubank;Conta corrente;Academia Corpo Ativo;Academia Corpo Ativo;Despesa;Saúde;-99.0;Essenciais;Fixo;Pix;Sim
+68a43af6e386;2025-01-06;2025-01;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-41.61;Essenciais;Variável;Débito;Sim
+78ee0a2b27e5;2025-01-06;2025-01;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-53.43;Estilo de vida;Variável;Pix;Sim
+600f592620c6;2025-01-06;2025-02;RecargaPay;Cartão de crédito;Streaming Música;Streaming Música;Despesa;Assinaturas e apps;-21.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+af4212bd4495;2025-01-07;2025-01;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-13.62;Essenciais;Variável;Pix;Sim
+95ff878873e2;2025-01-08;2025-01;Bradesco;Conta corrente;Aluguel Imobiliária Lar;Aluguel Imobiliária Lar;Despesa;Contas da casa;-1150.0;Essenciais;Fixo;Pix;Sim
+dc5b75c3e799;2025-01-08;2025-02;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-44.18;Estilo de vida;Variável;Cartão de crédito;Sim
+093bbd288fd8;2025-01-08;2025-01;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-24.36;Essenciais;Variável;Pix;Sim
+e559d141ceee;2025-01-09;2025-02;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-141.99;Essenciais;Variável;Cartão de crédito;Sim
+0b012c9200ce;2025-01-09;2025-01;Nubank;Conta corrente;Farmácia Saúde Já;Farmácia Saúde Já;Despesa;Saúde;-85.5;Essenciais;Variável;Débito;Sim
+9dec34e4bec3;2025-01-10;2025-01;Bradesco;Conta corrente;Faculdade EAD;Faculdade EAD;Despesa;Educação;-289.0;Essenciais;Fixo;Pix;Sim
+9d452486dbbc;2025-01-10;2025-01;Bradesco;Conta corrente;Pagamento fatura Crefisa;Crefisa;Pagamento de fatura;Pagamento de fatura;-274.87;;;Boleto;Não
+1524d0e28dec;2025-01-11;2025-01;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-428.68;;;Pix;Não
+c1d021c46aab;2025-01-11;2025-01;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-30.99;Essenciais;Variável;Débito;Sim
+49a5e7868399;2025-01-11;2025-01;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-28.24;Estilo de vida;Variável;Pix;Sim
+6d59f98b5a23;2025-01-11;2025-01;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;428.68;;;Pix;Não
+d248bfa03661;2025-01-12;2025-02;Crefisa;Cartão de crédito;Streaming Filmes;Streaming Filmes;Despesa;Assinaturas e apps;-44.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+b024f19eb809;2025-01-14;2025-01;Nubank;Conta corrente;Bilhete Metropolitano;Bilhete Metropolitano;Despesa;Transporte;-39.64;Essenciais;Variável;Pix;Sim
+8fafdb64f316;2025-01-15;2025-02;Crefisa;Cartão de crédito;Atacadão do Bairro;Atacadão do Bairro;Despesa;Mercado;-212.16;Essenciais;Variável;Cartão de crédito;Sim
+d546ed22da95;2025-01-15;2025-02;Crefisa;Cartão de crédito;Operadora Fibra Net;Operadora Fibra Net;Despesa;Contas da casa;-99.9;Essenciais;Fixo;Cartão de crédito;Sim
+ec715a43968c;2025-01-15;2025-01;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-26.37;Essenciais;Variável;Débito;Sim
+f06308c7f36e;2025-01-18;2025-01;Bradesco;Conta corrente;Energia Paulista;Energia Paulista;Despesa;Débitos automáticos;-178.37;Essenciais;Fixo;Débito automático;Sim
+f1c91e1f6fa8;2025-01-18;2025-02;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-52.97;Estilo de vida;Variável;Cartão de crédito;Sim
+8cf4840dcb6d;2025-01-18;2025-01;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-40.77;Essenciais;Variável;Débito;Sim
+e294674c6232;2025-01-18;2025-01;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-34.16;Essenciais;Variável;Pix;Sim
+638673bd0fc0;2025-01-19;2025-01;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-570.95;;;Pix;Não
+3f7fd9eb7ff6;2025-01-19;2025-02;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-144.49;Essenciais;Variável;Cartão de crédito;Sim
+508bd4bbbfa6;2025-01-19;2025-02;Crefisa;Cartão de crédito;Viagem fim de semana;Viagem fim de semana;Despesa;Lazer e viagem;-209.8;Estilo de vida;Eventual;Cartão de crédito;Sim
+6ff040920665;2025-01-19;2025-01;Nubank;Conta corrente;Bilhete Metropolitano;Bilhete Metropolitano;Despesa;Transporte;-20.85;Essenciais;Variável;Pix;Sim
+f400ee613210;2025-01-19;2025-01;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;570.95;;;Pix;Não
+8dfe04db8977;2025-01-20;2025-01;Bradesco;Conta corrente;Água e Esgoto;Água e Esgoto;Despesa;Débitos automáticos;-73.39;Essenciais;Fixo;Débito automático;Sim
+d6b9835250d8;2025-01-22;2025-01;Bradesco;Conta corrente;Taxa de documento;Taxa de documento;Despesa;Impostos e taxas;-44.64;Obrigações;Eventual;Boleto;Sim
+f2fd22c895ed;2025-01-22;2025-01;Nubank;Conta corrente;App de Nuvem;App de Nuvem;Despesa;Assinaturas e apps;-9.9;Estilo de vida;Fixo;Débito;Sim
+4838243bace1;2025-01-23;2025-01;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-81.03;Essenciais;Variável;Débito;Sim
+1a384fc249c4;2025-01-24;2025-01;Bradesco;Conta corrente;Ajuda à família;Ajuda à família;Despesa;Família;-294.57;Pessoas;Variável;Pix;Sim
+5e33ad53f4a0;2025-01-25;2025-01;Nubank;Conta corrente;Diarista;Diarista;Despesa;Serviços;-180.0;Pessoas;Fixo;Pix;Sim
+5f28412effeb;2025-01-26;2025-01;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-209.25;Essenciais;Variável;Débito;Sim
+927ead24c307;2025-01-27;2025-02;Crefisa;Cartão de crédito;Loja de Roupas Estilo;Loja de Roupas Estilo;Despesa;Compras;-168.97;Estilo de vida;Eventual;Cartão de crédito;Sim
+dd9ca16f9b1b;2025-01-27;2025-01;Nubank;Conta corrente;Farmácia Saúde Já;Farmácia Saúde Já;Despesa;Saúde;-49.46;Essenciais;Variável;Débito;Sim
+d2274ee1e842;2025-01-28;2025-02;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-56.75;Estilo de vida;Variável;Cartão de crédito;Sim
+54feeabf28a7;2025-01-28;2025-01;Nubank;Conta corrente;Rendimento da conta;Rendimento;Receita;Rendimentos;5.68;;;Transferência;Não
+33146725d77e;2025-02-01;2025-02;Crefisa;Cartão de crédito;Atacadão do Bairro;Atacadão do Bairro;Despesa;Mercado;-350.42;Essenciais;Variável;Cartão de crédito;Sim
+e145f52a1e0c;2025-02-03;2025-02;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-218.45;Essenciais;Variável;Cartão de crédito;Sim
+8c6a7e494f7c;2025-02-04;2025-02;Nubank;Conta corrente;Bilhete Metropolitano;Bilhete Metropolitano;Despesa;Transporte;-30.02;Essenciais;Variável;Pix;Sim
+443ce42b3b14;2025-02-04;2025-02;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-23.25;Estilo de vida;Variável;Pix;Sim
+eade70cedc19;2025-02-05;2025-02;Bradesco;Conta corrente;Salário Empresa Exemplo;Empresa Exemplo;Receita;Salário;4800;;;Pix;Não
+0b1f6b7ba434;2025-02-05;2025-03;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-123.06;Essenciais;Variável;Cartão de crédito;Sim
+f773567c652f;2025-02-05;2025-02;Nubank;Conta corrente;Academia Corpo Ativo;Academia Corpo Ativo;Despesa;Saúde;-99.0;Essenciais;Fixo;Pix;Sim
+6492c8779f13;2025-02-05;2025-02;Nubank;Conta corrente;Bilhete Metropolitano;Bilhete Metropolitano;Despesa;Transporte;-27.72;Essenciais;Variável;Pix;Sim
+be57982a795f;2025-02-06;2025-03;RecargaPay;Cartão de crédito;Streaming Música;Streaming Música;Despesa;Assinaturas e apps;-21.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+7d511a2e6dc2;2025-02-08;2025-02;Bradesco;Conta corrente;Aluguel Imobiliária Lar;Aluguel Imobiliária Lar;Despesa;Contas da casa;-1150.0;Essenciais;Fixo;Pix;Sim
+0144b8843152;2025-02-08;2025-02;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-46.68;Essenciais;Variável;Débito;Sim
+89d3844b15b0;2025-02-08;2025-02;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-160.34;Essenciais;Variável;Débito;Sim
+15120b86be73;2025-02-10;2025-02;Bradesco;Conta corrente;Faculdade EAD;Faculdade EAD;Despesa;Educação;-289.0;Essenciais;Fixo;Pix;Sim
+88fec1ea1719;2025-02-10;2025-02;Bradesco;Conta corrente;Pagamento fatura Crefisa;Crefisa;Pagamento de fatura;Pagamento de fatura;-1744.98;;;Boleto;Não
+d052850d16ea;2025-02-10;2025-02;Bradesco;Conta corrente;Pagamento fatura RecargaPay;RecargaPay;Pagamento de fatura;Pagamento de fatura;-21.9;;;Boleto;Não
+bfb15027b3c9;2025-02-11;2025-02;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-23.92;Essenciais;Variável;Débito;Sim
+9424f2f853a5;2025-02-11;2025-02;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-183.92;Essenciais;Variável;Débito;Sim
+18f6409dc3b3;2025-02-12;2025-03;Crefisa;Cartão de crédito;Streaming Filmes;Streaming Filmes;Despesa;Assinaturas e apps;-44.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+68ef73f51fdc;2025-02-13;2025-02;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-491.79;;;Pix;Não
+39f949504b7e;2025-02-13;2025-02;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;491.79;;;Pix;Não
+baa8705522da;2025-02-15;2025-03;Crefisa;Cartão de crédito;Operadora Fibra Net;Operadora Fibra Net;Despesa;Contas da casa;-99.9;Essenciais;Fixo;Cartão de crédito;Sim
+3141fecb078f;2025-02-16;2025-03;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-58.62;Estilo de vida;Variável;Cartão de crédito;Sim
+2e52a59cf95a;2025-02-17;2025-03;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-143.53;Essenciais;Variável;Cartão de crédito;Sim
+76ee59d27e89;2025-02-17;2025-02;Nubank;Conta corrente;Freelance de planilhas;Cliente Freelance;Receita;Renda extra;257.4;;;Pix;Não
+231be90059dc;2025-02-17;2025-02;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-17.65;Essenciais;Variável;Pix;Sim
+4b09f74d0301;2025-02-17;2025-02;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-20.84;Essenciais;Variável;Pix;Sim
+599501eaad20;2025-02-18;2025-02;Bradesco;Conta corrente;Energia Paulista;Energia Paulista;Despesa;Débitos automáticos;-197.75;Essenciais;Fixo;Débito automático;Sim
+a727e28986d2;2025-02-18;2025-02;Bradesco;Conta corrente;Taxa de documento;Taxa de documento;Despesa;Impostos e taxas;-77.23;Obrigações;Eventual;Boleto;Sim
+afcbd4f4083b;2025-02-18;2025-03;Crefisa;Cartão de crédito;Viagem fim de semana;Viagem fim de semana;Despesa;Lazer e viagem;-433.87;Estilo de vida;Eventual;Cartão de crédito;Sim
+a96a458c40e0;2025-02-20;2025-02;Bradesco;Conta corrente;Água e Esgoto;Água e Esgoto;Despesa;Débitos automáticos;-83.86;Essenciais;Fixo;Débito automático;Sim
+98af7f7b5e42;2025-02-20;2025-03;Crefisa;Cartão de crédito;Loja de Roupas Estilo;Loja de Roupas Estilo;Despesa;Compras;-151.88;Estilo de vida;Eventual;Cartão de crédito;Sim
+abcf6a021879;2025-02-20;2025-02;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-34.24;Essenciais;Variável;Débito;Sim
+5e4112ffefd9;2025-02-22;2025-02;Nubank;Conta corrente;App de Nuvem;App de Nuvem;Despesa;Assinaturas e apps;-9.9;Estilo de vida;Fixo;Débito;Sim
+cc4b88209dca;2025-02-23;2025-03;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-52.15;Estilo de vida;Variável;Cartão de crédito;Sim
+49c1a2505406;2025-02-24;2025-02;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-27.28;Essenciais;Variável;Pix;Sim
+c4edd4745732;2025-02-25;2025-02;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-599.12;;;Pix;Não
+78f9e66b48b0;2025-02-25;2025-03;Crefisa;Cartão de crédito;Juros do rotativo;Juros do rotativo;Despesa;Tarifas e juros;-19.0;Obrigações;Variável;Cartão de crédito;Sim
+e6a211c3d898;2025-02-25;2025-02;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-34.63;Essenciais;Variável;Débito;Sim
+cfb0961b7a06;2025-02-25;2025-02;Nubank;Conta corrente;Diarista;Diarista;Despesa;Serviços;-180.0;Pessoas;Fixo;Pix;Sim
+1df42f34bc6c;2025-02-25;2025-02;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;599.12;;;Pix;Não
+7d17d2399230;2025-02-27;2025-02;Nubank;Conta corrente;Farmácia Saúde Já;Farmácia Saúde Já;Despesa;Saúde;-114.14;Essenciais;Variável;Débito;Sim
+fbc46a86cac1;2025-02-28;2025-02;Nubank;Conta corrente;Rendimento da conta;Rendimento;Receita;Rendimentos;8.69;;;Transferência;Não
+7f09c4278b3b;2025-03-01;2025-03;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-27.44;Essenciais;Variável;Pix;Sim
+08de26e5bbc0;2025-03-02;2025-03;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-18.14;Essenciais;Variável;Débito;Sim
+ab8099bf054a;2025-03-04;2025-04;Crefisa;Cartão de crédito;Atacadão do Bairro;Atacadão do Bairro;Despesa;Mercado;-209.59;Essenciais;Variável;Cartão de crédito;Sim
+58bcf7ad93a4;2025-03-04;2025-03;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-33.68;Estilo de vida;Variável;Pix;Sim
+b5cf6ded41c8;2025-03-05;2025-03;Bradesco;Conta corrente;Salário Empresa Exemplo;Empresa Exemplo;Receita;Salário;4800;;;Pix;Não
+408d57921d1c;2025-03-05;2025-03;Nubank;Conta corrente;Academia Corpo Ativo;Academia Corpo Ativo;Despesa;Saúde;-99.0;Essenciais;Fixo;Pix;Sim
+5c747c15cbda;2025-03-05;2025-03;Nubank;Conta corrente;Farmácia Saúde Já;Farmácia Saúde Já;Despesa;Saúde;-29.88;Essenciais;Variável;Débito;Sim
+c6360de5c43f;2025-03-06;2025-03;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-24.06;Estilo de vida;Variável;Pix;Sim
+442224415527;2025-03-06;2025-04;RecargaPay;Cartão de crédito;Streaming Música;Streaming Música;Despesa;Assinaturas e apps;-21.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+1a54c080f9e1;2025-03-08;2025-03;Bradesco;Conta corrente;Aluguel Imobiliária Lar;Aluguel Imobiliária Lar;Despesa;Contas da casa;-1150.0;Essenciais;Fixo;Pix;Sim
+368804ddd2e8;2025-03-08;2025-03;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-464.4;;;Pix;Não
+112bc5aa5eea;2025-03-08;2025-03;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;464.4;;;Pix;Não
+7f03615698a4;2025-03-09;2025-04;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-29.31;Estilo de vida;Variável;Cartão de crédito;Sim
+5ea3fa18b643;2025-03-09;2025-04;Crefisa;Cartão de crédito;Atacadão do Bairro;Atacadão do Bairro;Despesa;Mercado;-152.41;Essenciais;Variável;Cartão de crédito;Sim
+8082552acf12;2025-03-10;2025-03;Bradesco;Conta corrente;Faculdade EAD;Faculdade EAD;Despesa;Educação;-289.0;Essenciais;Fixo;Pix;Sim
+4e6078eafe07;2025-03-10;2025-03;Bradesco;Conta corrente;Pagamento fatura Crefisa;Crefisa;Pagamento de fatura;Pagamento de fatura;-1126.91;;;Boleto;Não
+5dade135d2f0;2025-03-10;2025-03;Bradesco;Conta corrente;Pagamento fatura RecargaPay;RecargaPay;Pagamento de fatura;Pagamento de fatura;-21.9;;;Boleto;Não
+2f5e639569b0;2025-03-12;2025-04;Crefisa;Cartão de crédito;Streaming Filmes;Streaming Filmes;Despesa;Assinaturas e apps;-44.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+20f0e4e4b71e;2025-03-12;2025-03;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-35.29;Essenciais;Variável;Débito;Sim
+0502124bb97a;2025-03-15;2025-04;Crefisa;Cartão de crédito;Operadora Fibra Net;Operadora Fibra Net;Despesa;Contas da casa;-99.9;Essenciais;Fixo;Cartão de crédito;Sim
+7d109ddb588a;2025-03-16;2025-03;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-36.14;Estilo de vida;Variável;Pix;Sim
+a49140483bac;2025-03-18;2025-03;Bradesco;Conta corrente;Energia Paulista;Energia Paulista;Despesa;Débitos automáticos;-157.98;Essenciais;Fixo;Débito automático;Sim
+d26832167da4;2025-03-18;2025-03;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-23.91;Essenciais;Variável;Débito;Sim
+741e3a454c4e;2025-03-18;2025-03;Nubank;Conta corrente;Freelance de planilhas;Cliente Freelance;Receita;Renda extra;731.97;;;Pix;Não
+b70ac2cf290d;2025-03-18;2025-03;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-165.68;Essenciais;Variável;Débito;Sim
+7e9b2d6c57f1;2025-03-20;2025-03;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-458.35;;;Pix;Não
+1e103645ebf0;2025-03-20;2025-03;Bradesco;Conta corrente;Água e Esgoto;Água e Esgoto;Despesa;Débitos automáticos;-74.62;Essenciais;Fixo;Débito automático;Sim
+4b7bbc0490c0;2025-03-20;2025-04;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-66.31;Estilo de vida;Variável;Cartão de crédito;Sim
+6e1695b3a6d3;2025-03-20;2025-03;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-50.57;Estilo de vida;Variável;Pix;Sim
+34e4f6d68583;2025-03-20;2025-03;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;458.35;;;Pix;Não
+6d04a758db4a;2025-03-21;2025-04;Crefisa;Cartão de crédito;Loja de Roupas Estilo;Loja de Roupas Estilo;Despesa;Compras;-234.33;Estilo de vida;Eventual;Cartão de crédito;Sim
+ebe40f0e2a86;2025-03-21;2025-03;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-14.9;Essenciais;Variável;Pix;Sim
+038a0f8b66be;2025-03-22;2025-04;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-80.93;Essenciais;Variável;Cartão de crédito;Sim
+78147243e18a;2025-03-22;2025-03;Nubank;Conta corrente;App de Nuvem;App de Nuvem;Despesa;Assinaturas e apps;-9.9;Estilo de vida;Fixo;Débito;Sim
+d325feccdf94;2025-03-24;2025-04;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-122.61;Essenciais;Variável;Cartão de crédito;Sim
+6284c2902e13;2025-03-24;2025-03;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-25.42;Essenciais;Variável;Débito;Sim
+da377c5e7838;2025-03-25;2025-03;Nubank;Conta corrente;Diarista;Diarista;Despesa;Serviços;-180.0;Pessoas;Fixo;Pix;Sim
+da100a0c38fe;2025-03-25;2025-03;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-16.55;Essenciais;Variável;Pix;Sim
+d2be41c6cad2;2025-03-25;2025-03;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-133.37;Essenciais;Variável;Débito;Sim
+c71a313f95b7;2025-03-27;2025-03;Bradesco;Conta corrente;Ajuda à família;Ajuda à família;Despesa;Família;-206.08;Pessoas;Variável;Pix;Sim
+eba70f940ad2;2025-03-27;2025-03;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-191.67;Essenciais;Variável;Débito;Sim
+1fcdea61f6a4;2025-03-27;2025-04;RecargaPay;Cartão de crédito;Pet Shop Amigo;Pet Shop Amigo;Despesa;Pets;-72.5;Essenciais;Variável;Cartão de crédito;Sim
+4ee768114452;2025-03-28;2025-03;Nubank;Conta corrente;Rendimento da conta;Rendimento;Receita;Rendimentos;1.91;;;Transferência;Não
+b6cd567bc450;2025-04-03;2025-04;Crefisa;Cartão de crédito;Loja de Roupas Estilo;Loja de Roupas Estilo;Despesa;Compras;-282.83;Estilo de vida;Eventual;Cartão de crédito;Sim
+fd2af33f5fed;2025-04-04;2025-04;Bradesco;Conta corrente;Ajuda à família;Ajuda à família;Despesa;Família;-218.31;Pessoas;Variável;Pix;Sim
+7283716a97ea;2025-04-04;2025-04;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-34.9;Essenciais;Variável;Débito;Sim
+152abcc21ba0;2025-04-05;2025-04;Bradesco;Conta corrente;Salário Empresa Exemplo;Empresa Exemplo;Receita;Salário;4800;;;Pix;Não
+5c8e3ca28428;2025-04-05;2025-05;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-54.54;Estilo de vida;Variável;Cartão de crédito;Sim
+6be9d0943695;2025-04-05;2025-04;Nubank;Conta corrente;Academia Corpo Ativo;Academia Corpo Ativo;Despesa;Saúde;-99.0;Essenciais;Fixo;Pix;Sim
+655e61356b0f;2025-04-06;2025-05;RecargaPay;Cartão de crédito;Pet Shop Amigo;Pet Shop Amigo;Despesa;Pets;-149.61;Essenciais;Variável;Cartão de crédito;Sim
+83a95d60a263;2025-04-06;2025-05;RecargaPay;Cartão de crédito;Streaming Música;Streaming Música;Despesa;Assinaturas e apps;-21.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+a18ceb8da9d4;2025-04-07;2025-04;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-544.87;;;Pix;Não
+973ab49d4889;2025-04-07;2025-04;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;544.87;;;Pix;Não
+63f047215cb6;2025-04-08;2025-04;Bradesco;Conta corrente;Aluguel Imobiliária Lar;Aluguel Imobiliária Lar;Despesa;Contas da casa;-1150.0;Essenciais;Fixo;Pix;Sim
+8d9c7a4008d1;2025-04-10;2025-04;Bradesco;Conta corrente;Faculdade EAD;Faculdade EAD;Despesa;Educação;-289.0;Essenciais;Fixo;Pix;Sim
+2d7a1b55588a;2025-04-10;2025-04;Bradesco;Conta corrente;Pagamento fatura Crefisa;Crefisa;Pagamento de fatura;Pagamento de fatura;-1323.12;;;Boleto;Não
+16af0993fc43;2025-04-10;2025-04;Bradesco;Conta corrente;Pagamento fatura RecargaPay;RecargaPay;Pagamento de fatura;Pagamento de fatura;-94.4;;;Boleto;Não
+20cc0083730e;2025-04-10;2025-05;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-70.45;Estilo de vida;Variável;Cartão de crédito;Sim
+4e61e41024e4;2025-04-11;2025-04;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-519.56;;;Pix;Não
+70e250d3ef2f;2025-04-11;2025-05;Crefisa;Cartão de crédito;Viagem fim de semana;Viagem fim de semana;Despesa;Lazer e viagem;-254.53;Estilo de vida;Eventual;Cartão de crédito;Sim
+edf96b95ff80;2025-04-11;2025-04;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;519.56;;;Pix;Não
+1cd64ea8c833;2025-04-12;2025-05;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-140.96;Essenciais;Variável;Cartão de crédito;Sim
+23d6ea9ef13c;2025-04-12;2025-05;Crefisa;Cartão de crédito;Streaming Filmes;Streaming Filmes;Despesa;Assinaturas e apps;-44.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+6324878f4bf9;2025-04-15;2025-05;Crefisa;Cartão de crédito;Operadora Fibra Net;Operadora Fibra Net;Despesa;Contas da casa;-99.9;Essenciais;Fixo;Cartão de crédito;Sim
+1b6c7e58a36e;2025-04-15;2025-04;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-58.27;Estilo de vida;Variável;Pix;Sim
+cd89ef8e715b;2025-04-15;2025-04;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-20.77;Estilo de vida;Variável;Pix;Sim
+e542bd24341b;2025-04-16;2025-05;Crefisa;Cartão de crédito;Atacadão do Bairro;Atacadão do Bairro;Despesa;Mercado;-184.03;Essenciais;Variável;Cartão de crédito;Sim
+651c7f2cb9b1;2025-04-18;2025-04;Bradesco;Conta corrente;Energia Paulista;Energia Paulista;Despesa;Débitos automáticos;-144.54;Essenciais;Fixo;Débito automático;Sim
+b2757fb3b7cc;2025-04-18;2025-05;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-37.6;Estilo de vida;Variável;Cartão de crédito;Sim
+1fbf66fa3256;2025-04-18;2025-04;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-13.8;Essenciais;Variável;Pix;Sim
+5112c6aca8d4;2025-04-19;2025-05;Crefisa;Cartão de crédito;Atacadão do Bairro;Atacadão do Bairro;Despesa;Mercado;-306.76;Essenciais;Variável;Cartão de crédito;Sim
+3bfcf6ca314a;2025-04-19;2025-05;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-145.56;Essenciais;Variável;Cartão de crédito;Sim
+96b5f6e18019;2025-04-20;2025-04;Bradesco;Conta corrente;Água e Esgoto;Água e Esgoto;Despesa;Débitos automáticos;-64.42;Essenciais;Fixo;Débito automático;Sim
+14c09f2807d8;2025-04-20;2025-04;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-13.92;Essenciais;Variável;Pix;Sim
+c9790538d862;2025-04-21;2025-04;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-20.23;Estilo de vida;Variável;Pix;Sim
+a0bb72e3f8fe;2025-04-21;2025-04;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-105.74;Essenciais;Variável;Débito;Sim
+a9381e917dca;2025-04-22;2025-04;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-16.85;Essenciais;Variável;Débito;Sim
+23f357fc367f;2025-04-22;2025-04;Nubank;Conta corrente;App de Nuvem;App de Nuvem;Despesa;Assinaturas e apps;-9.9;Estilo de vida;Fixo;Débito;Sim
+a59b1ff64bf7;2025-04-22;2025-04;Nubank;Conta corrente;Loja Online Tudo;Loja Online Tudo;Despesa;Compras;-193.62;Estilo de vida;Eventual;Pix;Sim
+851e78dc62d9;2025-04-25;2025-04;Nubank;Conta corrente;Diarista;Diarista;Despesa;Serviços;-180.0;Pessoas;Fixo;Pix;Sim
+e72ad36fd633;2025-04-25;2025-04;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-52.1;Estilo de vida;Variável;Pix;Sim
+e73892e494a0;2025-04-25;2025-04;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-97.77;Essenciais;Variável;Débito;Sim
+e243200a2d3d;2025-04-26;2025-05;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-169.45;Essenciais;Variável;Cartão de crédito;Sim
+1811a77db55b;2025-04-28;2025-04;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-22.98;Essenciais;Variável;Pix;Sim
+98728b327353;2025-04-28;2025-04;Nubank;Conta corrente;Rendimento da conta;Rendimento;Receita;Rendimentos;1.55;;;Transferência;Não
+72cf7b12061b;2025-05-03;2025-05;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-24.81;Essenciais;Variável;Débito;Sim
+d85b671f887c;2025-05-04;2025-06;RecargaPay;Cartão de crédito;Pet Shop Amigo;Pet Shop Amigo;Despesa;Pets;-72.23;Essenciais;Variável;Cartão de crédito;Sim
+7abe5b9f1948;2025-05-05;2025-05;Bradesco;Conta corrente;Salário Empresa Exemplo;Empresa Exemplo;Receita;Salário;4800;;;Pix;Não
+bd2dde4314c5;2025-05-05;2025-06;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-191.53;Essenciais;Variável;Cartão de crédito;Sim
+ac8404a711f5;2025-05-05;2025-05;Nubank;Conta corrente;Academia Corpo Ativo;Academia Corpo Ativo;Despesa;Saúde;-99.0;Essenciais;Fixo;Pix;Sim
+da59be95d720;2025-05-05;2025-05;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-25.19;Essenciais;Variável;Pix;Sim
+34b4d152d4db;2025-05-05;2025-05;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-11.15;Essenciais;Variável;Pix;Sim
+737b2de7a394;2025-05-06;2025-05;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-42.09;Essenciais;Variável;Débito;Sim
+d24ba40e94c9;2025-05-06;2025-06;RecargaPay;Cartão de crédito;Streaming Música;Streaming Música;Despesa;Assinaturas e apps;-21.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+ed7a563fafab;2025-05-07;2025-05;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-216.64;Essenciais;Variável;Débito;Sim
+e2b016b72fb8;2025-05-07;2025-05;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-145.71;Essenciais;Variável;Débito;Sim
+3d8c1a718905;2025-05-08;2025-05;Bradesco;Conta corrente;Aluguel Imobiliária Lar;Aluguel Imobiliária Lar;Despesa;Contas da casa;-1150.0;Essenciais;Fixo;Pix;Sim
+d3b5c642db9e;2025-05-09;2025-06;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-29.87;Estilo de vida;Variável;Cartão de crédito;Sim
+aef46f4002cd;2025-05-09;2025-05;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-16.77;Estilo de vida;Variável;Pix;Sim
+5556528b4e5c;2025-05-10;2025-05;Bradesco;Conta corrente;Faculdade EAD;Faculdade EAD;Despesa;Educação;-289.0;Essenciais;Fixo;Pix;Sim
+02ae93ad5198;2025-05-10;2025-05;Bradesco;Conta corrente;Pagamento fatura Crefisa;Crefisa;Pagamento de fatura;Pagamento de fatura;-1508.68;;;Boleto;Não
+ec9ce4935e4b;2025-05-10;2025-05;Bradesco;Conta corrente;Pagamento fatura RecargaPay;RecargaPay;Pagamento de fatura;Pagamento de fatura;-171.51;;;Boleto;Não
+0f8e20c2aea3;2025-05-10;2025-06;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-102.39;Essenciais;Variável;Cartão de crédito;Sim
+61a58ac532a2;2025-05-10;2025-05;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-20.74;Essenciais;Variável;Débito;Sim
+942e5f7c13fa;2025-05-11;2025-05;Nubank;Conta corrente;Pix para amigos;Pix para amigos;Despesa;Pix para pessoas;-66.0;Pessoas;Variável;Pix;Sim
+7ea2d5354331;2025-05-12;2025-06;Crefisa;Cartão de crédito;Loja de Roupas Estilo;Loja de Roupas Estilo;Despesa;Compras;-187.62;Estilo de vida;Eventual;Cartão de crédito;Sim
+70215e233397;2025-05-12;2025-06;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-117.51;Essenciais;Variável;Cartão de crédito;Sim
+e2ac3c9a5691;2025-05-12;2025-06;Crefisa;Cartão de crédito;Streaming Filmes;Streaming Filmes;Despesa;Assinaturas e apps;-44.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+3b5013817111;2025-05-14;2025-06;Crefisa;Cartão de crédito;Atacadão do Bairro;Atacadão do Bairro;Despesa;Mercado;-129.89;Essenciais;Variável;Cartão de crédito;Sim
+08406c5a99d6;2025-05-14;2025-05;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-58.18;Estilo de vida;Variável;Pix;Sim
+9747f1c0f493;2025-05-14;2025-05;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-28.27;Essenciais;Variável;Pix;Sim
+346ef17897dd;2025-05-15;2025-06;Crefisa;Cartão de crédito;Operadora Fibra Net;Operadora Fibra Net;Despesa;Contas da casa;-99.9;Essenciais;Fixo;Cartão de crédito;Sim
+713c37ff323d;2025-05-15;2025-05;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-22.32;Essenciais;Variável;Débito;Sim
+5f6d4d8a1331;2025-05-16;2025-05;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-437.03;;;Pix;Não
+331f6b7a5836;2025-05-16;2025-05;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;437.03;;;Pix;Não
+1323e9514f49;2025-05-17;2025-06;Crefisa;Cartão de crédito;Juros do rotativo;Juros do rotativo;Despesa;Tarifas e juros;-27.65;Obrigações;Variável;Cartão de crédito;Sim
+769524057330;2025-05-18;2025-05;Bradesco;Conta corrente;Energia Paulista;Energia Paulista;Despesa;Débitos automáticos;-124.73;Essenciais;Fixo;Débito automático;Sim
+3fb67396f06f;2025-05-18;2025-05;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-511.85;;;Pix;Não
+43725100b721;2025-05-18;2025-05;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;511.85;;;Pix;Não
+16cbe8775949;2025-05-19;2025-05;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-19.64;Essenciais;Variável;Pix;Sim
+10f6f190b6fc;2025-05-20;2025-05;Bradesco;Conta corrente;Água e Esgoto;Água e Esgoto;Despesa;Débitos automáticos;-84.81;Essenciais;Fixo;Débito automático;Sim
+6ea87af0296f;2025-05-21;2025-05;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-24.5;Estilo de vida;Variável;Pix;Sim
+9302021ad75b;2025-05-22;2025-06;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-35.58;Estilo de vida;Variável;Cartão de crédito;Sim
+8fde70dff19d;2025-05-22;2025-06;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-163.61;Essenciais;Variável;Cartão de crédito;Sim
+80cefde4842b;2025-05-22;2025-06;Crefisa;Cartão de crédito;Viagem fim de semana;Viagem fim de semana;Despesa;Lazer e viagem;-333.36;Estilo de vida;Eventual;Cartão de crédito;Sim
+311df53f7b25;2025-05-22;2025-05;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-20.36;Essenciais;Variável;Débito;Sim
+00605f560fea;2025-05-22;2025-05;Nubank;Conta corrente;App de Nuvem;App de Nuvem;Despesa;Assinaturas e apps;-9.9;Estilo de vida;Fixo;Débito;Sim
+9614119f4111;2025-05-23;2025-05;Nubank;Conta corrente;Freelance de planilhas;Cliente Freelance;Receita;Renda extra;586.94;;;Pix;Não
+06ab36108b64;2025-05-25;2025-05;Nubank;Conta corrente;Diarista;Diarista;Despesa;Serviços;-180.0;Pessoas;Fixo;Pix;Sim
+edab56e95f0b;2025-05-25;2025-05;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-176.13;Essenciais;Variável;Débito;Sim
+428cc60cf956;2025-05-28;2025-05;Nubank;Conta corrente;Pix para amigos;Pix para amigos;Despesa;Pix para pessoas;-102.1;Pessoas;Variável;Pix;Sim
+f5f0941a8ab5;2025-05-28;2025-05;Nubank;Conta corrente;Rendimento da conta;Rendimento;Receita;Rendimentos;4.04;;;Transferência;Não
+ce8e3245d850;2025-06-01;2025-06;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-23.22;Estilo de vida;Variável;Pix;Sim
+0cc5627e01fe;2025-06-03;2025-06;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-135.54;Essenciais;Variável;Cartão de crédito;Sim
+ec06eada4c52;2025-06-05;2025-06;Bradesco;Conta corrente;Salário Empresa Exemplo;Empresa Exemplo;Receita;Salário;4800;;;Pix;Não
+e8b49eef0145;2025-06-05;2025-06;Nubank;Conta corrente;Academia Corpo Ativo;Academia Corpo Ativo;Despesa;Saúde;-99.0;Essenciais;Fixo;Pix;Sim
+4457018303c2;2025-06-06;2025-07;RecargaPay;Cartão de crédito;Streaming Música;Streaming Música;Despesa;Assinaturas e apps;-21.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+ab375ca5357b;2025-06-07;2025-07;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-137.63;Essenciais;Variável;Cartão de crédito;Sim
+2daf10030788;2025-06-07;2025-06;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-25.43;Essenciais;Variável;Débito;Sim
+39ba5795d0f2;2025-06-08;2025-06;Bradesco;Conta corrente;Aluguel Imobiliária Lar;Aluguel Imobiliária Lar;Despesa;Contas da casa;-1150.0;Essenciais;Fixo;Pix;Sim
+391f06a2fcc5;2025-06-08;2025-06;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-39.32;Essenciais;Variável;Débito;Sim
+ea3cb0c4d289;2025-06-08;2025-06;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-11.59;Essenciais;Variável;Pix;Sim
+6bb2abc252e1;2025-06-10;2025-06;Bradesco;Conta corrente;Faculdade EAD;Faculdade EAD;Despesa;Educação;-289.0;Essenciais;Fixo;Pix;Sim
+4f940bf12f62;2025-06-10;2025-06;Bradesco;Conta corrente;Pagamento fatura Crefisa;Crefisa;Pagamento de fatura;Pagamento de fatura;-1599.35;;;Boleto;Não
+648112da1f17;2025-06-10;2025-06;Bradesco;Conta corrente;Pagamento fatura RecargaPay;RecargaPay;Pagamento de fatura;Pagamento de fatura;-94.13;;;Boleto;Não
+72eeee4f2147;2025-06-10;2025-06;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-486.92;;;Pix;Não
+9524db1a2d45;2025-06-10;2025-06;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;486.92;;;Pix;Não
+980688b9a101;2025-06-11;2025-07;Crefisa;Cartão de crédito;Atacadão do Bairro;Atacadão do Bairro;Despesa;Mercado;-354.85;Essenciais;Variável;Cartão de crédito;Sim
+ef36d3592096;2025-06-11;2025-07;Crefisa;Cartão de crédito;Juros do rotativo;Juros do rotativo;Despesa;Tarifas e juros;-25.44;Obrigações;Variável;Cartão de crédito;Sim
+e1daf6bf2dd6;2025-06-11;2025-07;RecargaPay;Cartão de crédito;Pet Shop Amigo;Pet Shop Amigo;Despesa;Pets;-77.54;Essenciais;Variável;Cartão de crédito;Sim
+b5a09dd9786d;2025-06-12;2025-06;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-499.27;;;Pix;Não
+149d0447bab5;2025-06-12;2025-07;Crefisa;Cartão de crédito;Streaming Filmes;Streaming Filmes;Despesa;Assinaturas e apps;-44.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+308319165614;2025-06-12;2025-06;Nubank;Conta corrente;Freelance de planilhas;Cliente Freelance;Receita;Renda extra;690.15;;;Pix;Não
+48da2d0c0266;2025-06-12;2025-06;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;499.27;;;Pix;Não
+fe71dd60afaf;2025-06-13;2025-07;Crefisa;Cartão de crédito;Viagem fim de semana;Viagem fim de semana;Despesa;Lazer e viagem;-442.8;Estilo de vida;Eventual;Cartão de crédito;Sim
+3a45c33a0242;2025-06-13;2025-06;Nubank;Conta corrente;Bilhete Metropolitano;Bilhete Metropolitano;Despesa;Transporte;-25.95;Essenciais;Variável;Pix;Sim
+add782420b33;2025-06-15;2025-07;Crefisa;Cartão de crédito;Operadora Fibra Net;Operadora Fibra Net;Despesa;Contas da casa;-99.9;Essenciais;Fixo;Cartão de crédito;Sim
+d908d6a3c4e7;2025-06-16;2025-07;Crefisa;Cartão de crédito;Atacadão do Bairro;Atacadão do Bairro;Despesa;Mercado;-243.32;Essenciais;Variável;Cartão de crédito;Sim
+7c4e5414d28f;2025-06-16;2025-06;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-27.11;Essenciais;Variável;Débito;Sim
+b14c7b3f79fe;2025-06-17;2025-06;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-20.69;Essenciais;Variável;Débito;Sim
+11108030dd08;2025-06-18;2025-06;Bradesco;Conta corrente;Energia Paulista;Energia Paulista;Despesa;Débitos automáticos;-192.15;Essenciais;Fixo;Débito automático;Sim
+cef4d0aebb47;2025-06-18;2025-07;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-143.59;Essenciais;Variável;Cartão de crédito;Sim
+2eab1aed9c03;2025-06-18;2025-07;RecargaPay;Cartão de crédito;Pet Shop Amigo;Pet Shop Amigo;Despesa;Pets;-53.9;Essenciais;Variável;Cartão de crédito;Sim
+3a14959c0900;2025-06-19;2025-06;Bradesco;Conta corrente;Taxa de documento;Taxa de documento;Despesa;Impostos e taxas;-82.01;Obrigações;Eventual;Boleto;Sim
+6d649ea4c268;2025-06-19;2025-06;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-47.43;Essenciais;Variável;Débito;Sim
+529e22fd30dc;2025-06-19;2025-06;Nubank;Conta corrente;Pix para amigos;Pix para amigos;Despesa;Pix para pessoas;-59.73;Pessoas;Variável;Pix;Sim
+bacfe4ab8e50;2025-06-19;2025-06;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-47.04;Essenciais;Variável;Débito;Sim
+96619e17d96c;2025-06-20;2025-06;Bradesco;Conta corrente;Água e Esgoto;Água e Esgoto;Despesa;Débitos automáticos;-84.65;Essenciais;Fixo;Débito automático;Sim
+e3ee22efff6d;2025-06-20;2025-07;Crefisa;Cartão de crédito;Loja de Roupas Estilo;Loja de Roupas Estilo;Despesa;Compras;-153.63;Estilo de vida;Eventual;Cartão de crédito;Sim
+7c7083d05c4d;2025-06-20;2025-06;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-32.21;Estilo de vida;Variável;Pix;Sim
+4c7702715681;2025-06-22;2025-07;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-71.89;Estilo de vida;Variável;Cartão de crédito;Sim
+925f2a76c6c0;2025-06-22;2025-07;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-29.89;Estilo de vida;Variável;Cartão de crédito;Sim
+415482d4a274;2025-06-22;2025-07;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-36.77;Estilo de vida;Variável;Cartão de crédito;Sim
+233f9f9b9c8c;2025-06-22;2025-06;Nubank;Conta corrente;App de Nuvem;App de Nuvem;Despesa;Assinaturas e apps;-9.9;Estilo de vida;Fixo;Débito;Sim
+f65f9e9fe007;2025-06-22;2025-06;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-11.66;Essenciais;Variável;Pix;Sim
+8c0de3aa8573;2025-06-23;2025-07;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-63.32;Estilo de vida;Variável;Cartão de crédito;Sim
+a5995dfc4e9d;2025-06-25;2025-06;Nubank;Conta corrente;Diarista;Diarista;Despesa;Serviços;-180.0;Pessoas;Fixo;Pix;Sim
+c2fd0dea8a5e;2025-06-26;2025-06;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-20.63;Essenciais;Variável;Pix;Sim
+3eb7a42e2570;2025-06-27;2025-06;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-173.92;Essenciais;Variável;Débito;Sim
+8fb5dae39c8f;2025-06-28;2025-06;Nubank;Conta corrente;Rendimento da conta;Rendimento;Receita;Rendimentos;7.86;;;Transferência;Não
+0848b1065a61;2025-06-28;2025-06;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-81.44;Essenciais;Variável;Débito;Sim
+15654a8369ea;2025-07-01;2025-07;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-110.06;Essenciais;Variável;Cartão de crédito;Sim
+b9b5a1bb149a;2025-07-01;2025-07;Nubank;Conta corrente;Pix para amigos;Pix para amigos;Despesa;Pix para pessoas;-116.33;Pessoas;Variável;Pix;Sim
+3c0762b86527;2025-07-04;2025-08;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-40.05;Estilo de vida;Variável;Cartão de crédito;Sim
+31e8db04bb79;2025-07-04;2025-07;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-22.78;Estilo de vida;Variável;Pix;Sim
+7f7c134394d7;2025-07-05;2025-07;Bradesco;Conta corrente;Salário Empresa Exemplo;Empresa Exemplo;Receita;Salário;4800;;;Pix;Não
+b22bfe5d44b3;2025-07-05;2025-08;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-55.98;Estilo de vida;Variável;Cartão de crédito;Sim
+5baf3e1e920a;2025-07-05;2025-07;Nubank;Conta corrente;Academia Corpo Ativo;Academia Corpo Ativo;Despesa;Saúde;-99.0;Essenciais;Fixo;Pix;Sim
+c2d030128173;2025-07-05;2025-07;Nubank;Conta corrente;Farmácia Saúde Já;Farmácia Saúde Já;Despesa;Saúde;-90.5;Essenciais;Variável;Débito;Sim
+6bba77f3e53c;2025-07-06;2025-08;Crefisa;Cartão de crédito;Atacadão do Bairro;Atacadão do Bairro;Despesa;Mercado;-371.64;Essenciais;Variável;Cartão de crédito;Sim
+931c9aabd2c4;2025-07-06;2025-07;Nubank;Conta corrente;Loja Online Tudo;Loja Online Tudo;Despesa;Compras;-102.97;Estilo de vida;Eventual;Pix;Sim
+d93da28d1b08;2025-07-06;2025-08;RecargaPay;Cartão de crédito;Pet Shop Amigo;Pet Shop Amigo;Despesa;Pets;-104.69;Essenciais;Variável;Cartão de crédito;Sim
+6436b882d4c1;2025-07-06;2025-08;RecargaPay;Cartão de crédito;Streaming Música;Streaming Música;Despesa;Assinaturas e apps;-21.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+97e3a9de4282;2025-07-07;2025-08;Crefisa;Cartão de crédito;Atacadão do Bairro;Atacadão do Bairro;Despesa;Mercado;-132.7;Essenciais;Variável;Cartão de crédito;Sim
+7a26be790333;2025-07-08;2025-07;Bradesco;Conta corrente;Aluguel Imobiliária Lar;Aluguel Imobiliária Lar;Despesa;Contas da casa;-1150.0;Essenciais;Fixo;Pix;Sim
+3d755061eed9;2025-07-08;2025-07;Nubank;Conta corrente;Estorno Lanchonete da Esquina;Lanchonete da Esquina;Estorno;Alimentação fora;14.08;Estilo de vida;Variável;Pix;Não
+c80ccbd7d1d7;2025-07-08;2025-07;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-38.22;Estilo de vida;Variável;Pix;Sim
+8b00128fab86;2025-07-10;2025-07;Bradesco;Conta corrente;Faculdade EAD;Faculdade EAD;Despesa;Educação;-289.0;Essenciais;Fixo;Pix;Sim
+9c1dfa7fef0c;2025-07-10;2025-07;Bradesco;Conta corrente;Pagamento fatura Crefisa;Crefisa;Pagamento de fatura;Pagamento de fatura;-1957.99;;;Boleto;Não
+c4fe7d09a966;2025-07-10;2025-07;Bradesco;Conta corrente;Pagamento fatura RecargaPay;RecargaPay;Pagamento de fatura;Pagamento de fatura;-153.34;;;Boleto;Não
+ccc1feda5d0b;2025-07-11;2025-07;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-16.66;Essenciais;Variável;Débito;Sim
+4b8ba1711fd1;2025-07-11;2025-07;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-25.21;Essenciais;Variável;Débito;Sim
+ae4f49901cd5;2025-07-12;2025-08;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-131.58;Essenciais;Variável;Cartão de crédito;Sim
+2cdc1f8f6414;2025-07-12;2025-08;Crefisa;Cartão de crédito;Streaming Filmes;Streaming Filmes;Despesa;Assinaturas e apps;-44.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+1821781b96ec;2025-07-12;2025-07;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-17.13;Essenciais;Variável;Pix;Sim
+de2ccca9db07;2025-07-13;2025-08;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-69.88;Estilo de vida;Variável;Cartão de crédito;Sim
+91f556ce5549;2025-07-13;2025-08;Crefisa;Cartão de crédito;Viagem fim de semana;Viagem fim de semana;Despesa;Lazer e viagem;-324.99;Estilo de vida;Eventual;Cartão de crédito;Sim
+2a689a55d7ce;2025-07-15;2025-08;Crefisa;Cartão de crédito;Operadora Fibra Net;Operadora Fibra Net;Despesa;Contas da casa;-99.9;Essenciais;Fixo;Cartão de crédito;Sim
+5a8946a9ed69;2025-07-17;2025-07;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-21.16;Essenciais;Variável;Pix;Sim
+4599cfaa378a;2025-07-18;2025-07;Bradesco;Conta corrente;Energia Paulista;Energia Paulista;Despesa;Débitos automáticos;-130.06;Essenciais;Fixo;Débito automático;Sim
+88c10bc6d9d8;2025-07-18;2025-07;Nubank;Conta corrente;Pix para amigos;Pix para amigos;Despesa;Pix para pessoas;-90.34;Pessoas;Variável;Pix;Sim
+1b559c7c0b10;2025-07-18;2025-07;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-70.34;Essenciais;Variável;Débito;Sim
+2f1b3194fd64;2025-07-19;2025-07;Nubank;Conta corrente;Pix para amigos;Pix para amigos;Despesa;Pix para pessoas;-24.63;Pessoas;Variável;Pix;Sim
+792b83d7ebdb;2025-07-19;2025-07;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-77.87;Essenciais;Variável;Débito;Sim
+fdc4cb7455f5;2025-07-20;2025-07;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-416.41;;;Pix;Não
+e7e9917ad4df;2025-07-20;2025-07;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-550.08;;;Pix;Não
+4c775ba4be1e;2025-07-20;2025-07;Bradesco;Conta corrente;Água e Esgoto;Água e Esgoto;Despesa;Débitos automáticos;-72.51;Essenciais;Fixo;Débito automático;Sim
+19027c2ddf52;2025-07-20;2025-07;Nubank;Conta corrente;Bilhete Metropolitano;Bilhete Metropolitano;Despesa;Transporte;-48.93;Essenciais;Variável;Pix;Sim
+f4d374dbb903;2025-07-20;2025-07;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;416.41;;;Pix;Não
+8a7685d38335;2025-07-20;2025-07;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;550.08;;;Pix;Não
+2ecca9b3de67;2025-07-21;2025-07;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-15.76;Essenciais;Variável;Débito;Sim
+eaec3f8e5b2c;2025-07-22;2025-07;Nubank;Conta corrente;App de Nuvem;App de Nuvem;Despesa;Assinaturas e apps;-9.9;Estilo de vida;Fixo;Débito;Sim
+2a32fe19f2c2;2025-07-22;2025-07;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-46.07;Estilo de vida;Variável;Pix;Sim
+a3f8643b06c6;2025-07-23;2025-07;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-35.04;Estilo de vida;Variável;Pix;Sim
+082dea2f4a47;2025-07-25;2025-07;Nubank;Conta corrente;Diarista;Diarista;Despesa;Serviços;-180.0;Pessoas;Fixo;Pix;Sim
+92e3b05037c1;2025-07-26;2025-07;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-33.77;Essenciais;Variável;Débito;Sim
+a715e7dd3519;2025-07-28;2025-07;Nubank;Conta corrente;Rendimento da conta;Rendimento;Receita;Rendimentos;6.62;;;Transferência;Não
+11771d0f02b5;2025-08-01;2025-08;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-134.28;Essenciais;Variável;Cartão de crédito;Sim
+c140b9807caa;2025-08-01;2025-08;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-75.64;Essenciais;Variável;Débito;Sim
+59670f977149;2025-08-02;2025-08;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-22.58;Essenciais;Variável;Débito;Sim
+61c8326cbf5f;2025-08-02;2025-08;RecargaPay;Cartão de crédito;Pet Shop Amigo;Pet Shop Amigo;Despesa;Pets;-133.13;Essenciais;Variável;Cartão de crédito;Sim
+d23457d96cd9;2025-08-03;2025-08;Crefisa;Cartão de crédito;Juros do rotativo;Juros do rotativo;Despesa;Tarifas e juros;-18.43;Obrigações;Variável;Cartão de crédito;Sim
+39e69fcf00c1;2025-08-03;2025-08;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-26.06;Essenciais;Variável;Débito;Sim
+58e3f2525d1b;2025-08-04;2025-09;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-38.17;Estilo de vida;Variável;Cartão de crédito;Sim
+31a53602b6f7;2025-08-04;2025-08;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-10.29;Essenciais;Variável;Pix;Sim
+b3c3206d9c89;2025-08-05;2025-08;Bradesco;Conta corrente;Salário Empresa Exemplo;Empresa Exemplo;Receita;Salário;4800;;;Pix;Não
+e0382b7eff73;2025-08-05;2025-08;Nubank;Conta corrente;Academia Corpo Ativo;Academia Corpo Ativo;Despesa;Saúde;-99.0;Essenciais;Fixo;Pix;Sim
+0e347f13f7c3;2025-08-05;2025-08;Nubank;Conta corrente;Pix para amigos;Pix para amigos;Despesa;Pix para pessoas;-52.85;Pessoas;Variável;Pix;Sim
+ee97376b9a77;2025-08-06;2025-08;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-18.35;Essenciais;Variável;Débito;Sim
+77970cdccefb;2025-08-06;2025-08;Nubank;Conta corrente;Pix para amigos;Pix para amigos;Despesa;Pix para pessoas;-101.51;Pessoas;Variável;Pix;Sim
+fb7130b65f6f;2025-08-06;2025-09;RecargaPay;Cartão de crédito;Streaming Música;Streaming Música;Despesa;Assinaturas e apps;-21.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+e6fd5a9b1c0f;2025-08-08;2025-08;Bradesco;Conta corrente;Aluguel Imobiliária Lar;Aluguel Imobiliária Lar;Despesa;Contas da casa;-1150.0;Essenciais;Fixo;Pix;Sim
+968b0d3e2df9;2025-08-09;2025-09;RecargaPay;Cartão de crédito;Pet Shop Amigo;Pet Shop Amigo;Despesa;Pets;-56.35;Essenciais;Variável;Cartão de crédito;Sim
+cc111c3cff91;2025-08-10;2025-08;Bradesco;Conta corrente;Faculdade EAD;Faculdade EAD;Despesa;Educação;-289.0;Essenciais;Fixo;Pix;Sim
+3ce87f312559;2025-08-10;2025-08;Bradesco;Conta corrente;Pagamento fatura Crefisa;Crefisa;Pagamento de fatura;Pagamento de fatura;-1424.33;;;Boleto;Não
+6d244a0723f1;2025-08-10;2025-08;Bradesco;Conta corrente;Pagamento fatura RecargaPay;RecargaPay;Pagamento de fatura;Pagamento de fatura;-259.72;;;Boleto;Não
+67532749cde5;2025-08-10;2025-08;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-42.69;Estilo de vida;Variável;Pix;Sim
+e88994441012;2025-08-12;2025-09;Crefisa;Cartão de crédito;Streaming Filmes;Streaming Filmes;Despesa;Assinaturas e apps;-44.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+14f9514f07bc;2025-08-14;2025-09;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-217.58;Essenciais;Variável;Cartão de crédito;Sim
+c35082eeca70;2025-08-15;2025-08;Bradesco;Conta corrente;Ajuda à família;Ajuda à família;Despesa;Família;-124.79;Pessoas;Variável;Pix;Sim
+b875f9f8c615;2025-08-15;2025-08;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-407.55;;;Pix;Não
+062617804e49;2025-08-15;2025-09;Crefisa;Cartão de crédito;Operadora Fibra Net;Operadora Fibra Net;Despesa;Contas da casa;-99.9;Essenciais;Fixo;Cartão de crédito;Sim
+96733a6cb669;2025-08-15;2025-08;Nubank;Conta corrente;Pix para amigos;Pix para amigos;Despesa;Pix para pessoas;-77.6;Pessoas;Variável;Pix;Sim
+401d5d41a73a;2025-08-15;2025-08;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;407.55;;;Pix;Não
+bf669d056c9c;2025-08-17;2025-09;Crefisa;Cartão de crédito;Atacadão do Bairro;Atacadão do Bairro;Despesa;Mercado;-277.28;Essenciais;Variável;Cartão de crédito;Sim
+c564bc433455;2025-08-18;2025-08;Bradesco;Conta corrente;Energia Paulista;Energia Paulista;Despesa;Débitos automáticos;-201.62;Essenciais;Fixo;Débito automático;Sim
+589405653b6d;2025-08-18;2025-08;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-30.21;Essenciais;Variável;Débito;Sim
+27a91cff58cb;2025-08-19;2025-08;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-158.9;Essenciais;Variável;Débito;Sim
+cf39c721f880;2025-08-20;2025-08;Bradesco;Conta corrente;Água e Esgoto;Água e Esgoto;Despesa;Débitos automáticos;-89.19;Essenciais;Fixo;Débito automático;Sim
+ac5b24f093c8;2025-08-20;2025-09;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-48.15;Estilo de vida;Variável;Cartão de crédito;Sim
+b53dc044e659;2025-08-20;2025-08;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-31.73;Estilo de vida;Variável;Pix;Sim
+8deca022d003;2025-08-20;2025-08;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-58.37;Estilo de vida;Variável;Pix;Sim
+bce9ccd2a4ca;2025-08-22;2025-08;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-541.77;;;Pix;Não
+01cdf2b8c232;2025-08-22;2025-08;Nubank;Conta corrente;App de Nuvem;App de Nuvem;Despesa;Assinaturas e apps;-9.9;Estilo de vida;Fixo;Débito;Sim
+5f72e11b6519;2025-08-22;2025-08;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-40.08;Estilo de vida;Variável;Pix;Sim
+aae7c24c4342;2025-08-22;2025-08;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;541.77;;;Pix;Não
+0a439633e448;2025-08-24;2025-09;Crefisa;Cartão de crédito;Atacadão do Bairro;Atacadão do Bairro;Despesa;Mercado;-224.63;Essenciais;Variável;Cartão de crédito;Sim
+7362766b457c;2025-08-25;2025-08;Nubank;Conta corrente;Diarista;Diarista;Despesa;Serviços;-180.0;Pessoas;Fixo;Pix;Sim
+e457ce7b8dc4;2025-08-25;2025-08;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-9.24;Essenciais;Variável;Pix;Sim
+74328d61e9fc;2025-08-26;2025-08;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-13.64;Essenciais;Variável;Pix;Sim
+c6d843cd279c;2025-08-27;2025-09;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-52.77;Estilo de vida;Variável;Cartão de crédito;Sim
+a09f1061ca8e;2025-08-28;2025-08;Nubank;Conta corrente;Rendimento da conta;Rendimento;Receita;Rendimentos;4.76;;;Transferência;Não
+c14b42fe0e7c;2025-09-01;2025-09;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-72.43;Estilo de vida;Variável;Cartão de crédito;Sim
+1cee07b5f71a;2025-09-01;2025-09;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-23.06;Essenciais;Variável;Débito;Sim
+3648ed7e7f17;2025-09-01;2025-09;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-24.42;Essenciais;Variável;Pix;Sim
+2120e0a642f5;2025-09-03;2025-09;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-23.79;Estilo de vida;Variável;Pix;Sim
+f3125737cc10;2025-09-03;2025-09;RecargaPay;Cartão de crédito;Pet Shop Amigo;Pet Shop Amigo;Despesa;Pets;-83.8;Essenciais;Variável;Cartão de crédito;Sim
+704594147c24;2025-09-05;2025-09;Bradesco;Conta corrente;Salário Empresa Exemplo;Empresa Exemplo;Receita;Salário;4800;;;Pix;Não
+85c62cb879c3;2025-09-05;2025-10;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-154.17;Essenciais;Variável;Cartão de crédito;Sim
+56b3911bc384;2025-09-05;2025-09;Nubank;Conta corrente;Academia Corpo Ativo;Academia Corpo Ativo;Despesa;Saúde;-99.0;Essenciais;Fixo;Pix;Sim
+eac3d087e3bb;2025-09-06;2025-10;Crefisa;Cartão de crédito;Loja de Roupas Estilo;Loja de Roupas Estilo;Despesa;Compras;-132.78;Estilo de vida;Eventual;Cartão de crédito;Sim
+c83b586b94bb;2025-09-06;2025-10;RecargaPay;Cartão de crédito;Streaming Música;Streaming Música;Despesa;Assinaturas e apps;-21.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+921e7f3b6919;2025-09-07;2025-10;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-187.26;Essenciais;Variável;Cartão de crédito;Sim
+e35803356a27;2025-09-07;2025-09;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-12.63;Essenciais;Variável;Pix;Sim
+abed6a411bec;2025-09-08;2025-09;Bradesco;Conta corrente;Aluguel Imobiliária Lar;Aluguel Imobiliária Lar;Despesa;Contas da casa;-1150.0;Essenciais;Fixo;Pix;Sim
+f4d20f50c63d;2025-09-08;2025-10;Crefisa;Cartão de crédito;Atacadão do Bairro;Atacadão do Bairro;Despesa;Mercado;-285.77;Essenciais;Variável;Cartão de crédito;Sim
+1ae4aef9e27c;2025-09-10;2025-09;Bradesco;Conta corrente;Ajuda à família;Ajuda à família;Despesa;Família;-255.12;Pessoas;Variável;Pix;Sim
+ca6e97dc77df;2025-09-10;2025-09;Bradesco;Conta corrente;Faculdade EAD;Faculdade EAD;Despesa;Educação;-289.0;Essenciais;Fixo;Pix;Sim
+e23242f3fddd;2025-09-10;2025-09;Bradesco;Conta corrente;Pagamento fatura Crefisa;Crefisa;Pagamento de fatura;Pagamento de fatura;-1075.81;;;Boleto;Não
+b0a7897e7999;2025-09-10;2025-09;Bradesco;Conta corrente;Pagamento fatura RecargaPay;RecargaPay;Pagamento de fatura;Pagamento de fatura;-162.05;;;Boleto;Não
+8c4448885c1f;2025-09-10;2025-09;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-524.64;;;Pix;Não
+a8aef64bfce3;2025-09-10;2025-10;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-63.27;Estilo de vida;Variável;Cartão de crédito;Sim
+1c819b6c9d49;2025-09-10;2025-09;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;524.64;;;Pix;Não
+3a2ebde2f2b6;2025-09-11;2025-09;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-20.82;Estilo de vida;Variável;Pix;Sim
+f9154f5324e6;2025-09-12;2025-10;Crefisa;Cartão de crédito;Streaming Filmes;Streaming Filmes;Despesa;Assinaturas e apps;-44.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+3f980c29ff3f;2025-09-13;2025-09;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-39.4;Estilo de vida;Variável;Pix;Sim
+d94ed88ae7eb;2025-09-14;2025-10;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-102.53;Essenciais;Variável;Cartão de crédito;Sim
+b1173bbad4d8;2025-09-15;2025-10;Crefisa;Cartão de crédito;Operadora Fibra Net;Operadora Fibra Net;Despesa;Contas da casa;-99.9;Essenciais;Fixo;Cartão de crédito;Sim
+b1dbea9e677a;2025-09-15;2025-09;Nubank;Conta corrente;Pix para amigos;Pix para amigos;Despesa;Pix para pessoas;-36.71;Pessoas;Variável;Pix;Sim
+21a69dc3677c;2025-09-16;2025-10;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-131.18;Essenciais;Variável;Cartão de crédito;Sim
+3761f44fbc45;2025-09-16;2025-09;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-34.17;Essenciais;Variável;Pix;Sim
+4a121801bbb7;2025-09-18;2025-09;Bradesco;Conta corrente;Energia Paulista;Energia Paulista;Despesa;Débitos automáticos;-182.33;Essenciais;Fixo;Débito automático;Sim
+a73604555b13;2025-09-19;2025-10;Crefisa;Cartão de crédito;Viagem fim de semana;Viagem fim de semana;Despesa;Lazer e viagem;-300.28;Estilo de vida;Eventual;Cartão de crédito;Sim
+83179202a0c6;2025-09-20;2025-09;Bradesco;Conta corrente;Água e Esgoto;Água e Esgoto;Despesa;Débitos automáticos;-84.21;Essenciais;Fixo;Débito automático;Sim
+3ae50de79584;2025-09-22;2025-09;Nubank;Conta corrente;App de Nuvem;App de Nuvem;Despesa;Assinaturas e apps;-9.9;Estilo de vida;Fixo;Débito;Sim
+5a95e31401ad;2025-09-23;2025-09;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-19.67;Essenciais;Variável;Débito;Sim
+0612188d0229;2025-09-23;2025-09;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-142.08;Essenciais;Variável;Débito;Sim
+e9716a6277a4;2025-09-24;2025-09;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-164.72;Essenciais;Variável;Débito;Sim
+2aaf68e27ce4;2025-09-25;2025-09;Nubank;Conta corrente;Diarista;Diarista;Despesa;Serviços;-180.0;Pessoas;Fixo;Pix;Sim
+15638047f5f3;2025-09-27;2025-09;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-29.54;Essenciais;Variável;Débito;Sim
+3c5b675cafed;2025-09-27;2025-09;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-11.29;Essenciais;Variável;Pix;Sim
+da6c0c398ab2;2025-09-28;2025-09;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-406.33;;;Pix;Não
+d27c7424d91d;2025-09-28;2025-10;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-53.97;Estilo de vida;Variável;Cartão de crédito;Sim
+db1ee6260502;2025-09-28;2025-09;Nubank;Conta corrente;Rendimento da conta;Rendimento;Receita;Rendimentos;2.7;;;Transferência;Não
+c84593620e23;2025-09-28;2025-09;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;406.33;;;Pix;Não
+e2ea75148362;2025-10-01;2025-10;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-50.97;Estilo de vida;Variável;Cartão de crédito;Sim
+79f61d11bc28;2025-10-02;2025-10;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-15.62;Essenciais;Variável;Pix;Sim
+6b8875e71574;2025-10-02;2025-10;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-191.89;Essenciais;Variável;Débito;Sim
+21ab06ae63f6;2025-10-03;2025-10;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-70.62;Estilo de vida;Variável;Cartão de crédito;Sim
+9b4f0cd048db;2025-10-03;2025-10;Crefisa;Cartão de crédito;Loja de Roupas Estilo;Loja de Roupas Estilo;Despesa;Compras;-102.86;Estilo de vida;Eventual;Cartão de crédito;Sim
+3e54774b8c85;2025-10-05;2025-10;Bradesco;Conta corrente;Salário Empresa Exemplo;Empresa Exemplo;Receita;Salário;4800;;;Pix;Não
+c4eddc06d6de;2025-10-05;2025-10;Nubank;Conta corrente;Academia Corpo Ativo;Academia Corpo Ativo;Despesa;Saúde;-99.0;Essenciais;Fixo;Pix;Sim
+f53c759eaa25;2025-10-06;2025-10;Nubank;Conta corrente;Pix para amigos;Pix para amigos;Despesa;Pix para pessoas;-139.52;Pessoas;Variável;Pix;Sim
+2f644587ce4b;2025-10-06;2025-11;RecargaPay;Cartão de crédito;Streaming Música;Streaming Música;Despesa;Assinaturas e apps;-21.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+9ae3565bb212;2025-10-08;2025-10;Bradesco;Conta corrente;Aluguel Imobiliária Lar;Aluguel Imobiliária Lar;Despesa;Contas da casa;-1150.0;Essenciais;Fixo;Pix;Sim
+6237194eb85c;2025-10-10;2025-10;Bradesco;Conta corrente;Faculdade EAD;Faculdade EAD;Despesa;Educação;-289.0;Essenciais;Fixo;Pix;Sim
+5cc688d94114;2025-10-10;2025-10;Bradesco;Conta corrente;Pagamento fatura Crefisa;Crefisa;Pagamento de fatura;Pagamento de fatura;-1780.46;;;Boleto;Não
+1e9043c5beda;2025-10-10;2025-10;Bradesco;Conta corrente;Pagamento fatura RecargaPay;RecargaPay;Pagamento de fatura;Pagamento de fatura;-21.9;;;Boleto;Não
+2af7062ea50d;2025-10-11;2025-10;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-37.13;Estilo de vida;Variável;Pix;Sim
+710e3456601e;2025-10-11;2025-10;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-152.49;Essenciais;Variável;Débito;Sim
+ddb0f2e15c0a;2025-10-12;2025-11;Crefisa;Cartão de crédito;Streaming Filmes;Streaming Filmes;Despesa;Assinaturas e apps;-44.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+31ad4de966fa;2025-10-13;2025-10;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-518.79;;;Pix;Não
+afc81abf9cd5;2025-10-13;2025-10;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;518.79;;;Pix;Não
+564a9f186526;2025-10-14;2025-11;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-170.45;Essenciais;Variável;Cartão de crédito;Sim
+5c2faeef7e3d;2025-10-14;2025-10;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-29.62;Estilo de vida;Variável;Pix;Sim
+e52f38552a33;2025-10-15;2025-11;Crefisa;Cartão de crédito;Operadora Fibra Net;Operadora Fibra Net;Despesa;Contas da casa;-99.9;Essenciais;Fixo;Cartão de crédito;Sim
+04cf2ea36057;2025-10-17;2025-11;Crefisa;Cartão de crédito;Juros do rotativo;Juros do rotativo;Despesa;Tarifas e juros;-38.0;Obrigações;Variável;Cartão de crédito;Sim
+f4b822a75ed9;2025-10-17;2025-10;Nubank;Conta corrente;Bilhete Metropolitano;Bilhete Metropolitano;Despesa;Transporte;-43.83;Essenciais;Variável;Pix;Sim
+e1a16adc0993;2025-10-18;2025-10;Bradesco;Conta corrente;Energia Paulista;Energia Paulista;Despesa;Débitos automáticos;-111.62;Essenciais;Fixo;Débito automático;Sim
+f07bbc30410c;2025-10-19;2025-10;Nubank;Conta corrente;Farmácia Saúde Já;Farmácia Saúde Já;Despesa;Saúde;-51.41;Essenciais;Variável;Débito;Sim
+1778c1796e00;2025-10-19;2025-10;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-8.54;Essenciais;Variável;Pix;Sim
+14e10703be4e;2025-10-19;2025-11;RecargaPay;Cartão de crédito;Pet Shop Amigo;Pet Shop Amigo;Despesa;Pets;-51.39;Essenciais;Variável;Cartão de crédito;Sim
+dc9df21a0080;2025-10-20;2025-10;Bradesco;Conta corrente;Água e Esgoto;Água e Esgoto;Despesa;Débitos automáticos;-83.0;Essenciais;Fixo;Débito automático;Sim
+994f2321f354;2025-10-20;2025-11;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-102.87;Essenciais;Variável;Cartão de crédito;Sim
+17cd0da531a6;2025-10-21;2025-11;Crefisa;Cartão de crédito;Atacadão do Bairro;Atacadão do Bairro;Despesa;Mercado;-354.04;Essenciais;Variável;Cartão de crédito;Sim
+6c2c459e8968;2025-10-22;2025-10;Nubank;Conta corrente;App de Nuvem;App de Nuvem;Despesa;Assinaturas e apps;-9.9;Estilo de vida;Fixo;Débito;Sim
+1329ca69e32a;2025-10-23;2025-11;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-161.76;Essenciais;Variável;Cartão de crédito;Sim
+4d5885518708;2025-10-23;2025-10;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-13.55;Essenciais;Variável;Débito;Sim
+1dbb9c76a118;2025-10-24;2025-10;Bradesco;Conta corrente;Taxa de documento;Taxa de documento;Despesa;Impostos e taxas;-42.6;Obrigações;Eventual;Boleto;Sim
+8e99cb3b9647;2025-10-24;2025-10;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-16.99;Essenciais;Variável;Pix;Sim
+3067c7db1f80;2025-10-25;2025-10;Nubank;Conta corrente;Diarista;Diarista;Despesa;Serviços;-180.0;Pessoas;Fixo;Pix;Sim
+11a547d84ae1;2025-10-25;2025-10;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-35.46;Estilo de vida;Variável;Pix;Sim
+5e56d7ef4bc9;2025-10-26;2025-10;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-438.45;;;Pix;Não
+f8882dd87a8e;2025-10-26;2025-11;Crefisa;Cartão de crédito;Atacadão do Bairro;Atacadão do Bairro;Despesa;Mercado;-359.59;Essenciais;Variável;Cartão de crédito;Sim
+fcaaccea67c3;2025-10-26;2025-10;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;438.45;;;Pix;Não
+85ea9166908f;2025-10-27;2025-11;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-169.86;Essenciais;Variável;Cartão de crédito;Sim
+ff0694ad2400;2025-10-27;2025-10;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-18.74;Essenciais;Variável;Pix;Sim
+1b54036253a8;2025-10-28;2025-10;Nubank;Conta corrente;Rendimento da conta;Rendimento;Receita;Rendimentos;6.76;;;Transferência;Não
+1d47ffa2e524;2025-11-01;2025-11;Nubank;Conta corrente;Loja Online Tudo;Loja Online Tudo;Despesa;Compras;-122.94;Estilo de vida;Eventual;Pix;Sim
+e3e528e440f7;2025-11-01;2025-11;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-30.26;Essenciais;Variável;Pix;Sim
+046de4d74925;2025-11-05;2025-11;Bradesco;Conta corrente;Salário Empresa Exemplo;Empresa Exemplo;Receita;Salário;4800;;;Pix;Não
+54c8d6d49bdd;2025-11-05;2025-12;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-120.44;Essenciais;Variável;Cartão de crédito;Sim
+a3a890fab2c7;2025-11-05;2025-11;Nubank;Conta corrente;Academia Corpo Ativo;Academia Corpo Ativo;Despesa;Saúde;-99.0;Essenciais;Fixo;Pix;Sim
+37951038d5c3;2025-11-05;2025-11;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-28.59;Essenciais;Variável;Pix;Sim
+9d81a7c57b7e;2025-11-06;2025-11;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-543.23;;;Pix;Não
+c8dbebec2071;2025-11-06;2025-11;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;543.23;;;Pix;Não
+45ffd75cd873;2025-11-06;2025-12;RecargaPay;Cartão de crédito;Streaming Música;Streaming Música;Despesa;Assinaturas e apps;-21.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+0e1f363dbfca;2025-11-08;2025-11;Bradesco;Conta corrente;Aluguel Imobiliária Lar;Aluguel Imobiliária Lar;Despesa;Contas da casa;-1150.0;Essenciais;Fixo;Pix;Sim
+698f6061bef8;2025-11-08;2025-11;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-20.04;Essenciais;Variável;Débito;Sim
+4397074d3f52;2025-11-10;2025-11;Bradesco;Conta corrente;Faculdade EAD;Faculdade EAD;Despesa;Educação;-289.0;Essenciais;Fixo;Pix;Sim
+ba8e01e174b1;2025-11-10;2025-11;Bradesco;Conta corrente;Pagamento fatura Crefisa;Crefisa;Pagamento de fatura;Pagamento de fatura;-1501.37;;;Boleto;Não
+ddb28a4bf272;2025-11-10;2025-11;Bradesco;Conta corrente;Pagamento fatura RecargaPay;RecargaPay;Pagamento de fatura;Pagamento de fatura;-73.29;;;Boleto;Não
+56ce7c357e24;2025-11-10;2025-12;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-165.71;Essenciais;Variável;Cartão de crédito;Sim
+1864f17d7261;2025-11-10;2025-11;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-33.91;Essenciais;Variável;Pix;Sim
+02b0c7f31cb3;2025-11-11;2025-12;Crefisa;Cartão de crédito;Viagem fim de semana;Viagem fim de semana;Despesa;Lazer e viagem;-328.34;Estilo de vida;Eventual;Cartão de crédito;Sim
+748d0ff46e68;2025-11-11;2025-11;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-18.93;Essenciais;Variável;Pix;Sim
+0288b1737110;2025-11-12;2025-11;Bradesco;Conta corrente;Ajuda à família;Ajuda à família;Despesa;Família;-181.05;Pessoas;Variável;Pix;Sim
+7381bcd415a9;2025-11-12;2025-12;Crefisa;Cartão de crédito;Streaming Filmes;Streaming Filmes;Despesa;Assinaturas e apps;-44.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+8e9bdc3094d4;2025-11-13;2025-11;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-581.15;;;Pix;Não
+37b66f2e09c8;2025-11-13;2025-11;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;581.15;;;Pix;Não
+90b441e35e8e;2025-11-15;2025-12;Crefisa;Cartão de crédito;Operadora Fibra Net;Operadora Fibra Net;Despesa;Contas da casa;-99.9;Essenciais;Fixo;Cartão de crédito;Sim
+2f8b5810e6e7;2025-11-15;2025-11;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-151.79;Essenciais;Variável;Débito;Sim
+829a77785ac5;2025-11-16;2025-11;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-39.85;Essenciais;Variável;Débito;Sim
+d3aec9daa905;2025-11-16;2025-11;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-31.64;Estilo de vida;Variável;Pix;Sim
+0b994895eefa;2025-11-17;2025-12;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-118.91;Essenciais;Variável;Cartão de crédito;Sim
+62b41a445e3e;2025-11-18;2025-11;Bradesco;Conta corrente;Energia Paulista;Energia Paulista;Despesa;Débitos automáticos;-216.6;Essenciais;Fixo;Débito automático;Sim
+d1eb29df8cc8;2025-11-18;2025-11;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-40.17;Essenciais;Variável;Débito;Sim
+7d8805915f16;2025-11-18;2025-11;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-46.3;Essenciais;Variável;Débito;Sim
+fc50ed876071;2025-11-18;2025-12;RecargaPay;Cartão de crédito;Pet Shop Amigo;Pet Shop Amigo;Despesa;Pets;-98.13;Essenciais;Variável;Cartão de crédito;Sim
+3921acd808e8;2025-11-20;2025-11;Bradesco;Conta corrente;Água e Esgoto;Água e Esgoto;Despesa;Débitos automáticos;-88.26;Essenciais;Fixo;Débito automático;Sim
+0caed99753e2;2025-11-20;2025-12;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-49.19;Estilo de vida;Variável;Cartão de crédito;Sim
+9674abdcb102;2025-11-22;2025-11;Nubank;Conta corrente;App de Nuvem;App de Nuvem;Despesa;Assinaturas e apps;-9.9;Estilo de vida;Fixo;Débito;Sim
+18c9a9a0dfb6;2025-11-23;2025-12;Crefisa;Cartão de crédito;Atacadão do Bairro;Atacadão do Bairro;Despesa;Mercado;-173.35;Essenciais;Variável;Cartão de crédito;Sim
+787bb48d840f;2025-11-24;2025-12;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-172.96;Essenciais;Variável;Cartão de crédito;Sim
+086f9431691d;2025-11-25;2025-12;Crefisa;Cartão de crédito;Juros do rotativo;Juros do rotativo;Despesa;Tarifas e juros;-12.0;Obrigações;Variável;Cartão de crédito;Sim
+65d6b7e640cf;2025-11-25;2025-11;Nubank;Conta corrente;Diarista;Diarista;Despesa;Serviços;-180.0;Pessoas;Fixo;Pix;Sim
+f9afa91b70de;2025-11-25;2025-11;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-29.53;Estilo de vida;Variável;Pix;Sim
+c0ff7ad98a73;2025-11-25;2025-11;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-153.87;Essenciais;Variável;Débito;Sim
+b0a3deecf48d;2025-11-26;2025-12;RecargaPay;Cartão de crédito;Pet Shop Amigo;Pet Shop Amigo;Despesa;Pets;-153.19;Essenciais;Variável;Cartão de crédito;Sim
+057a6ff15d19;2025-11-28;2025-11;Nubank;Conta corrente;Rendimento da conta;Rendimento;Receita;Rendimentos;7.76;;;Transferência;Não
+a63f760c691f;2025-12-01;2025-12;Crefisa;Cartão de crédito;Atacadão do Bairro;Atacadão do Bairro;Despesa;Mercado;-257.19;Essenciais;Variável;Cartão de crédito;Sim
+9e577652b197;2025-12-01;2025-12;Nubank;Conta corrente;App de Corrida;App de Corrida;Despesa;Transporte;-14.22;Essenciais;Variável;Débito;Sim
+da34f94b77f2;2025-12-01;2025-12;Nubank;Conta corrente;Farmácia Saúde Já;Farmácia Saúde Já;Despesa;Saúde;-90.99;Essenciais;Variável;Débito;Sim
+21bd9f779b4e;2025-12-02;2025-12;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-92.08;Essenciais;Variável;Cartão de crédito;Sim
+a4aa4c1dec61;2025-12-02;2025-12;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-24.4;Essenciais;Variável;Pix;Sim
+81c003b16b76;2025-12-04;2026-01;RecargaPay;Cartão de crédito;Pet Shop Amigo;Pet Shop Amigo;Despesa;Pets;-141.52;Essenciais;Variável;Cartão de crédito;Sim
+b4a8b94911fa;2025-12-05;2025-12;Bradesco;Conta corrente;Salário Empresa Exemplo;Empresa Exemplo;Receita;Salário;4800;;;Pix;Não
+1914266c18a6;2025-12-05;2025-12;Nubank;Conta corrente;Academia Corpo Ativo;Academia Corpo Ativo;Despesa;Saúde;-99.0;Essenciais;Fixo;Pix;Sim
+8c8586a25292;2025-12-06;2026-01;RecargaPay;Cartão de crédito;Streaming Música;Streaming Música;Despesa;Assinaturas e apps;-21.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+b676932c1bdf;2025-12-08;2025-12;Bradesco;Conta corrente;Aluguel Imobiliária Lar;Aluguel Imobiliária Lar;Despesa;Contas da casa;-1150.0;Essenciais;Fixo;Pix;Sim
+9ccc0244da2c;2025-12-08;2026-01;Crefisa;Cartão de crédito;App de Delivery;App de Delivery;Despesa;Alimentação fora;-56.83;Estilo de vida;Variável;Cartão de crédito;Sim
+60dba38103fa;2025-12-08;2026-01;Crefisa;Cartão de crédito;Loja de Roupas Estilo;Loja de Roupas Estilo;Despesa;Compras;-278.13;Estilo de vida;Eventual;Cartão de crédito;Sim
+a26ab50c558d;2025-12-09;2025-12;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-27.6;Estilo de vida;Variável;Pix;Sim
+177858479ee4;2025-12-09;2025-12;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-10.29;Essenciais;Variável;Pix;Sim
+29f7080ab4a3;2025-12-10;2025-12;Bradesco;Conta corrente;Faculdade EAD;Faculdade EAD;Despesa;Educação;-289.0;Essenciais;Fixo;Pix;Sim
+ef9cd8909b0d;2025-12-10;2025-12;Bradesco;Conta corrente;Pagamento fatura Crefisa;Crefisa;Pagamento de fatura;Pagamento de fatura;-1634.97;;;Boleto;Não
+e4ee36c327f3;2025-12-10;2025-12;Bradesco;Conta corrente;Pagamento fatura RecargaPay;RecargaPay;Pagamento de fatura;Pagamento de fatura;-273.22;;;Boleto;Não
+37f1650113f5;2025-12-11;2026-01;RecargaPay;Cartão de crédito;Pet Shop Amigo;Pet Shop Amigo;Despesa;Pets;-85.18;Essenciais;Variável;Cartão de crédito;Sim
+a4e0f4b6c67a;2025-12-12;2026-01;Crefisa;Cartão de crédito;Streaming Filmes;Streaming Filmes;Despesa;Assinaturas e apps;-44.9;Estilo de vida;Fixo;Cartão de crédito;Sim
+4d9d6f69e873;2025-12-13;2025-12;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-147.47;Essenciais;Variável;Débito;Sim
+5933d98506c9;2025-12-15;2026-01;Crefisa;Cartão de crédito;Operadora Fibra Net;Operadora Fibra Net;Despesa;Contas da casa;-99.9;Essenciais;Fixo;Cartão de crédito;Sim
+ccccccabf966;2025-12-15;2025-12;Nubank;Conta corrente;Padaria Central;Padaria Central;Despesa;Mercado;-27.25;Essenciais;Variável;Pix;Sim
+9535892ec809;2025-12-17;2025-12;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-107.06;Essenciais;Variável;Débito;Sim
+8437add82e0b;2025-12-17;2025-12;Nubank;Conta corrente;Supermercado Bom Preço;Supermercado Bom Preço;Despesa;Mercado;-152.98;Essenciais;Variável;Débito;Sim
+f7c8182f0d85;2025-12-18;2025-12;Bradesco;Conta corrente;Energia Paulista;Energia Paulista;Despesa;Débitos automáticos;-141.69;Essenciais;Fixo;Débito automático;Sim
+024cf825dd01;2025-12-18;2026-01;Crefisa;Cartão de crédito;Viagem fim de semana;Viagem fim de semana;Despesa;Lazer e viagem;-397.34;Estilo de vida;Eventual;Cartão de crédito;Sim
+914c1ff7139d;2025-12-20;2025-12;Bradesco;Conta corrente;Taxa de documento;Taxa de documento;Despesa;Impostos e taxas;-140.06;Obrigações;Eventual;Boleto;Sim
+8588c5ac10d2;2025-12-20;2025-12;Bradesco;Conta corrente;Água e Esgoto;Água e Esgoto;Despesa;Débitos automáticos;-90.77;Essenciais;Fixo;Débito automático;Sim
+fa8ceadd893d;2025-12-20;2025-12;Nubank;Conta corrente;Pix para amigos;Pix para amigos;Despesa;Pix para pessoas;-75.29;Pessoas;Variável;Pix;Sim
+07adf6bbf5e6;2025-12-21;2026-01;Crefisa;Cartão de crédito;Juros do rotativo;Juros do rotativo;Despesa;Tarifas e juros;-34.44;Obrigações;Variável;Cartão de crédito;Sim
+de3f61c634d7;2025-12-21;2026-01;Crefisa;Cartão de crédito;Posto Rodovia;Posto Rodovia;Despesa;Transporte;-218.48;Essenciais;Variável;Cartão de crédito;Sim
+7996b6009d55;2025-12-22;2025-12;Nubank;Conta corrente;App de Nuvem;App de Nuvem;Despesa;Assinaturas e apps;-9.9;Estilo de vida;Fixo;Débito;Sim
+706fcda5143e;2025-12-23;2025-12;Nubank;Conta corrente;Lanchonete da Esquina;Lanchonete da Esquina;Despesa;Alimentação fora;-29.31;Estilo de vida;Variável;Pix;Sim
+c9240a6ad4a2;2025-12-25;2025-12;Nubank;Conta corrente;Diarista;Diarista;Despesa;Serviços;-180.0;Pessoas;Fixo;Pix;Sim
+977d3c035a0e;2025-12-26;2025-12;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-454.31;;;Pix;Não
+7f9caf9e6a73;2025-12-26;2025-12;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;454.31;;;Pix;Não
+332bd3271af6;2025-12-27;2025-12;Bradesco;Conta corrente;Transferência para Nubank;Nubank;Transferência;Transferência entre contas;-533.43;;;Pix;Não
+014360f943f2;2025-12-27;2025-12;Nubank;Conta corrente;Transferência do Bradesco;Bradesco;Transferência;Transferência entre contas;533.43;;;Pix;Não
+6f4d86b86c72;2025-12-28;2025-12;Nubank;Conta corrente;Rendimento da conta;Rendimento;Receita;Rendimentos;3.49;;;Transferência;Não

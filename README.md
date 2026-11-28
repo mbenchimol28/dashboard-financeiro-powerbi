@@ -1,22 +1,22 @@
 # Finanças pessoais em Power BI
 
-Painel que junta duas contas correntes e dois cartões de crédito num lugar só para responder: **quanto entra, quanto sai, para onde vai o dinheiro e quanto dá para guardar por mês.**
+Painel que reúne duas contas correntes e dois cartões de crédito num lugar só. Ele responde quanto entra, quanto sai, para onde vai o dinheiro e quanto sobra por mês.
 
-> **Os dados deste repositório são fictícios.** Montei o painel com meus extratos e faturas reais. Para publicar, escrevi um gerador de dados com o mesmo formato e as mesmas regras, e troquei a fonte. Nomes de empresas, valores e a pessoa são inventados.
+> Os dados deste repositório são fictícios. O painel foi montado com meus extratos e faturas reais, mas para publicar eu escrevi um gerador de dados com o mesmo formato e as mesmas regras, e troquei a fonte. Nomes de empresas, valores e a pessoa são inventados.
 
 ![Visão geral](prints/1-visao-geral.png)
 
-📄 **[Relatório financeiro de 2025 com diagnóstico e planejamento](RELATORIO.md)**
+Também há um [relatório financeiro de 2025, com diagnóstico e planejamento](RELATORIO.md).
 
 ## Páginas
 
 | Página | O que responde |
 |---|---|
-| **Visão geral** | Quanto entrou, quanto saiu, quanto sobrou e para onde foi (treemap por grupo e categoria) |
-| **Gastos** | Despesas por categoria e estabelecimento, meio de pagamento, fixo × variável × eventual por mês |
-| **Fluxo de caixa** | Saldo diário de cada conta, origem do dinheiro e despesas por dia |
-| **Cartões** | Faturas contra o limite, mínimo, juros e no que o cartão foi usado |
-| **Recorrentes e extrato** | Gastos que se repetem todo mês e o extrato consolidado com filtro por tipo |
+| Visão geral | Quanto entrou, quanto saiu, quanto sobrou e para onde foi (treemap por grupo e categoria) |
+| Gastos | Despesas por categoria e estabelecimento, meio de pagamento e divisão entre fixo, variável e eventual por mês |
+| Fluxo de caixa | Saldo diário de cada conta, origem do dinheiro e despesas por dia |
+| Cartões | Faturas em relação ao limite, pagamento mínimo, juros e uso do cartão por estabelecimento |
+| Recorrentes e extrato | Gastos que se repetem todo mês e o extrato consolidado, com filtro por tipo |
 
 <details>
 <summary>Ver as outras páginas</summary>
@@ -32,30 +32,31 @@ Painel que junta duas contas correntes e dois cartões de crédito num lugar só
 
 | Tabela | Conteúdo |
 |---|---|
-| `fTransacoes` | 527 lançamentos: data, competência, conta, estabelecimento, tipo, categoria, valor com sinal, grupo, natureza, meio de pagamento e flag de recorrente |
-| `fFaturas` | 25 faturas: total, mínimo, vencimento e valor pago |
+| `fTransacoes` | 527 lançamentos com data, competência, conta, estabelecimento, tipo, categoria, valor com sinal, grupo, natureza, meio de pagamento e a marcação de recorrente |
+| `fFaturas` | 25 faturas com total, mínimo, vencimento e valor pago |
 | `dContas` | Contas, saldo inicial, saldo final e limite dos cartões |
 | `dCalendario` | Tabela de datas criada em DAX |
 
 Relacionamentos: `fTransacoes[conta]` → `dContas[conta]`, `fTransacoes[data]` → `dCalendario[Date]` e `fFaturas[cartao]` → `dContas[conta]`.
 
-**Regras de negócio**
-- **Transferência entre contas** e **pagamento de fatura** não contam como despesa. As compras do cartão já entram uma a uma; sem essa regra, o gasto no cartão seria contado duas vezes.
-- No cartão, a **competência é o mês da fatura**, não o da compra (compra depois do dia de fechamento vai para a fatura seguinte).
-- **Recorrente** = estabelecimento com despesa em 2 ou mais meses de competência.
+### Regras de negócio
 
-Mais de 30 medidas DAX (todas em [`powerbi/medidas.dax`](powerbi/medidas.dax)), entre elas: Receitas, Despesas, Resultado, Taxa de Poupança, Gasto Médio por Dia, % Custos Fixos, Saldo Acumulado, Uso do Limite e Custo Recorrente por Mês.
+- Transferência entre contas e pagamento de fatura não entram como despesa. As compras do cartão já aparecem uma a uma; contar também o pagamento da fatura duplicaria o gasto.
+- No cartão, a competência é o mês da fatura, e não o mês da compra. Compras feitas depois do dia de fechamento vão para a fatura seguinte.
+- Um estabelecimento é recorrente quando tem despesa em 2 ou mais meses de competência.
+
+O projeto tem mais de 30 medidas DAX, todas em [`powerbi/medidas.dax`](powerbi/medidas.dax). Entre elas estão Receitas, Despesas, Resultado, Taxa de Poupança, Gasto Médio por Dia, % Custos Fixos, Saldo Acumulado, Uso do Limite e Custo Recorrente por Mês.
 
 ## Dados fictícios
 
-O script [`gerar_dados.py`](gerar_dados.py) usa só a biblioteca padrão do Python e gera os 3 CSVs na pasta `powerbi/`:
+O script [`gerar_dados.py`](gerar_dados.py) usa só a biblioteca padrão do Python e grava os 3 CSVs na pasta `powerbi/`:
 
 ```bash
 python gerar_dados.py          # 12 meses a partir de jan/2025
 python gerar_dados.py 2024 24  # 24 meses a partir de jan/2024
 ```
 
-Ele simula salário, contas fixas, gastos variáveis e eventuais, transferências entre contas, compras no cartão com fechamento de fatura, pagamentos de fatura e estornos. Antes de gravar, confere sozinho que:
+O gerador simula salário, contas fixas, gastos variáveis e eventuais, transferências entre contas, compras no cartão com fechamento de fatura, pagamentos de fatura e estornos. Antes de gravar, ele confere três coisas:
 - cada fatura é igual à soma das compras do cartão naquela competência;
 - as transferências entre contas se anulam;
 - transferência e pagamento de fatura nunca são classificados como despesa.
@@ -63,7 +64,7 @@ Ele simula salário, contas fixas, gastos variáveis e eventuais, transferência
 ## Como abrir
 
 1. Baixe o repositório e abra `powerbi/FinancasMichel.pbip` no Power BI Desktop.
-2. Vá em **Transformar dados > Editar parâmetros** e troque **PastaDados** pelo caminho da pasta `powerbi` no seu computador (terminando com `\`).
+2. Vá em **Transformar dados > Editar parâmetros** e troque **PastaDados** pelo caminho da pasta `powerbi` no seu computador, terminando com `\`.
 3. Clique em **Atualizar**.
 
 ## Estrutura
@@ -82,4 +83,8 @@ Ele simula salário, contas fixas, gastos variáveis e eventuais, transferência
 
 ## Ferramentas
 
-Power BI Desktop (Power Query, DAX, PBIP) · Python
+Power BI Desktop (Power Query, DAX, PBIP) e Python.
+
+## Licença
+
+O código está sob a [licença MIT](LICENSE). Os dados deste repositório são fictícios.

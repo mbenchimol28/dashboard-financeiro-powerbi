@@ -129,7 +129,8 @@ def gerar(ano_inicio, meses):
     t.sort(key=lambda x: (x["data"], x["conta"], x["descricao"]))
     for n, x in enumerate(t):
         x["recorrente"] = "Sim" if x["tipo"] == "Despesa" and len(meses_por_estab[x["estabelecimento"]]) >= 2 else "Não"
-        x["id"] = hashlib.md5(f"{n}{x['data']}{x['conta']}{x['descricao']}{x['valor']}".encode()).hexdigest()[:12]
+        # Identificador de exibição, não de segurança: usedforsecurity=False mantém a saída idêntica.
+        x["id"] = hashlib.md5(f"{n}{x['data']}{x['conta']}{x['descricao']}{x['valor']}".encode(), usedforsecurity=False).hexdigest()[:12]
 
     contas = []
     for c, (tipo, inicial, limite) in CONTAS.items():

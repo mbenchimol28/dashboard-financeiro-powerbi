@@ -1,4 +1,4 @@
-expression PastaDados = "C:\Users\miche\Desktop\Finanças\projeto1-powerbi\powerbi\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+expression PastaDados = "C:\PowerBI\dados\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
 	lineageTag: eee1da12-8d18-40a9-814d-39e3257209a2
 
 	annotation PBI_ResultType = Text

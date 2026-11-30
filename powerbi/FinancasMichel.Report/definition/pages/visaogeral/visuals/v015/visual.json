@@ -25,7 +25,8 @@
                   "Property": "categoria"
                 }
               },
-              "queryRef": "fTransacoes.categoria"
+              "queryRef": "fTransacoes.categoria",
+              "nativeQueryRef": "categoria"
             }
           ]
         },
@@ -43,7 +44,8 @@
                 }
               },
               "queryRef": "fTransacoes.grupo",
-              "active": true
+              "active": true,
+              "nativeQueryRef": "grupo"
             }
           ]
         },
@@ -60,7 +62,8 @@
                   "Property": "Despesas"
                 }
               },
-              "queryRef": "fTransacoes.Despesas"
+              "queryRef": "fTransacoes.Despesas",
+              "nativeQueryRef": "Despesas"
             }
           ]
         }

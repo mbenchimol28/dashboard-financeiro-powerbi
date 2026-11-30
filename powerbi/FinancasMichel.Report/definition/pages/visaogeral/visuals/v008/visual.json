@@ -25,7 +25,8 @@
                   "Property": "Despesas"
                 }
               },
-              "queryRef": "fTransacoes.Despesas"
+              "queryRef": "fTransacoes.Despesas",
+              "nativeQueryRef": "Despesas"
             }
           ]
         }

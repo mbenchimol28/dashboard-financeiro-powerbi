@@ -26,7 +26,8 @@
                 }
               },
               "queryRef": "fFaturas.competencia",
-              "active": true
+              "active": true,
+              "nativeQueryRef": "competencia"
             }
           ]
         },
@@ -43,7 +44,8 @@
                   "Property": "Total Fatura"
                 }
               },
-              "queryRef": "fTransacoes.Total Fatura"
+              "queryRef": "fTransacoes.Total Fatura",
+              "nativeQueryRef": "Total Fatura"
             }
           ]
         },
@@ -60,7 +62,8 @@
                   "Property": "Limite do Cartão"
                 }
               },
-              "queryRef": "fTransacoes.Limite do Cartão"
+              "queryRef": "fTransacoes.Limite do Cartão",
+              "nativeQueryRef": "Limite do Cartão"
             }
           ]
         }

@@ -26,7 +26,8 @@
                 }
               },
               "queryRef": "dContas.conta",
-              "active": true
+              "active": true,
+              "nativeQueryRef": "conta"
             }
           ]
         }

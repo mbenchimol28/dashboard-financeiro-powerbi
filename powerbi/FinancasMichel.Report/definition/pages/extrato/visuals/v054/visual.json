@@ -25,7 +25,8 @@
                   "Property": "data"
                 }
               },
-              "queryRef": "fTransacoes.data"
+              "queryRef": "fTransacoes.data",
+              "nativeQueryRef": "data"
             },
             {
               "field": {
@@ -38,7 +39,8 @@
                   "Property": "conta"
                 }
               },
-              "queryRef": "dContas.conta"
+              "queryRef": "dContas.conta",
+              "nativeQueryRef": "conta"
             },
             {
               "field": {
@@ -51,7 +53,8 @@
                   "Property": "estabelecimento"
                 }
               },
-              "queryRef": "fTransacoes.estabelecimento"
+              "queryRef": "fTransacoes.estabelecimento",
+              "nativeQueryRef": "estabelecimento"
             },
             {
               "field": {
@@ -64,7 +67,8 @@
                   "Property": "categoria"
                 }
               },
-              "queryRef": "fTransacoes.categoria"
+              "queryRef": "fTransacoes.categoria",
+              "nativeQueryRef": "categoria"
             },
             {
               "field": {
@@ -77,7 +81,8 @@
                   "Property": "meio"
                 }
               },
-              "queryRef": "fTransacoes.meio"
+              "queryRef": "fTransacoes.meio",
+              "nativeQueryRef": "meio"
             },
             {
               "field": {
@@ -90,7 +95,8 @@
                   "Property": "valor"
                 }
               },
-              "queryRef": "fTransacoes.valor"
+              "queryRef": "fTransacoes.valor",
+              "nativeQueryRef": "valor"
             }
           ]
         }

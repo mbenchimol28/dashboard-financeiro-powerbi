@@ -25,7 +25,8 @@
                   "Property": "Taxa de Poupança"
                 }
               },
-              "queryRef": "fTransacoes.Taxa de Poupança"
+              "queryRef": "fTransacoes.Taxa de Poupança",
+              "nativeQueryRef": "Taxa de Poupança"
             },
             {
               "field": {
@@ -38,7 +39,8 @@
                   "Property": "Var. Receitas vs Mês Anterior"
                 }
               },
-              "queryRef": "fTransacoes.Var. Receitas vs Mês Anterior"
+              "queryRef": "fTransacoes.Var. Receitas vs Mês Anterior",
+              "nativeQueryRef": "Var. Receitas vs Mês Anterior"
             },
             {
               "field": {
@@ -51,7 +53,8 @@
                   "Property": "Var. Despesas vs Mês Anterior"
                 }
               },
-              "queryRef": "fTransacoes.Var. Despesas vs Mês Anterior"
+              "queryRef": "fTransacoes.Var. Despesas vs Mês Anterior",
+              "nativeQueryRef": "Var. Despesas vs Mês Anterior"
             },
             {
               "field": {
@@ -64,7 +67,8 @@
                   "Property": "Ticket Médio"
                 }
               },
-              "queryRef": "fTransacoes.Ticket Médio"
+              "queryRef": "fTransacoes.Ticket Médio",
+              "nativeQueryRef": "Ticket Médio"
             },
             {
               "field": {
@@ -77,7 +81,8 @@
                   "Property": "Qtd Despesas"
                 }
               },
-              "queryRef": "fTransacoes.Qtd Despesas"
+              "queryRef": "fTransacoes.Qtd Despesas",
+              "nativeQueryRef": "Qtd Despesas"
             }
           ]
         }

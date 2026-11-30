@@ -63,6 +63,10 @@ O gerador simula salário, contas fixas, gastos variáveis e eventuais, transfer
 
 ## Como abrir
 
+O [pacote Power BI para download](https://mbenchimol28.github.io/dashboard-financeiro-powerbi/power-bi.zip) inclui o layout original, o layout de telefone e a base fictícia embutida. Extraia o pacote, abra `powerbi/FinancasMichel.pbip` e selecione **Atualizar**.
+
+Para trabalhar diretamente com os CSVs do repositório:
+
 O projeto inclui layouts de telefone para as cinco páginas, com filtros, cartões e gráficos reorganizados em coluna. Use o seletor de layout no Power BI Desktop para conferir a versão vertical.
 
 1. Baixe o repositório e abra `powerbi/FinancasMichel.pbip` no Power BI Desktop.

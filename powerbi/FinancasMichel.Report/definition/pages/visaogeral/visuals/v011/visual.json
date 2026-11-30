@@ -25,7 +25,8 @@
                   "Property": "Saldo em Conta Hoje"
                 }
               },
-              "queryRef": "fTransacoes.Saldo em Conta Hoje"
+              "queryRef": "fTransacoes.Saldo em Conta Hoje",
+              "nativeQueryRef": "Saldo em Conta Hoje"
             }
           ]
         }

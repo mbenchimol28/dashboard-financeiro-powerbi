@@ -26,7 +26,8 @@
                 }
               },
               "queryRef": "dCalendario.Date",
-              "active": true
+              "active": true,
+              "nativeQueryRef": "Date"
             }
           ]
         },
@@ -43,7 +44,8 @@
                   "Property": "Despesas"
                 }
               },
-              "queryRef": "fTransacoes.Despesas"
+              "queryRef": "fTransacoes.Despesas",
+              "nativeQueryRef": "Despesas"
             }
           ]
         }

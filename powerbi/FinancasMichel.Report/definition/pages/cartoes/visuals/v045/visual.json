@@ -25,7 +25,8 @@
                   "Property": "cartao"
                 }
               },
-              "queryRef": "fFaturas.cartao"
+              "queryRef": "fFaturas.cartao",
+              "nativeQueryRef": "cartao"
             },
             {
               "field": {
@@ -38,7 +39,8 @@
                   "Property": "competencia"
                 }
               },
-              "queryRef": "fFaturas.competencia"
+              "queryRef": "fFaturas.competencia",
+              "nativeQueryRef": "competencia"
             },
             {
               "field": {
@@ -51,7 +53,8 @@
                   "Property": "vencimento"
                 }
               },
-              "queryRef": "fFaturas.vencimento"
+              "queryRef": "fFaturas.vencimento",
+              "nativeQueryRef": "vencimento"
             },
             {
               "field": {
@@ -64,7 +67,8 @@
                   "Property": "total"
                 }
               },
-              "queryRef": "fFaturas.total"
+              "queryRef": "fFaturas.total",
+              "nativeQueryRef": "total"
             },
             {
               "field": {
@@ -77,7 +81,8 @@
                   "Property": "minimo"
                 }
               },
-              "queryRef": "fFaturas.minimo"
+              "queryRef": "fFaturas.minimo",
+              "nativeQueryRef": "minimo"
             },
             {
               "field": {
@@ -90,7 +95,8 @@
                   "Property": "Uso do Limite"
                 }
               },
-              "queryRef": "fTransacoes.Uso do Limite"
+              "queryRef": "fTransacoes.Uso do Limite",
+              "nativeQueryRef": "Uso do Limite"
             }
           ]
         }

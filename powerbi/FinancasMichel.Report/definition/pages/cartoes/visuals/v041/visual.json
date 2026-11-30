@@ -25,7 +25,8 @@
                   "Property": "Tarifas e Juros"
                 }
               },
-              "queryRef": "fTransacoes.Tarifas e Juros"
+              "queryRef": "fTransacoes.Tarifas e Juros",
+              "nativeQueryRef": "Tarifas e Juros"
             }
           ]
         }

@@ -26,7 +26,8 @@
                 }
               },
               "queryRef": "fTransacoes.Mês",
-              "active": true
+              "active": true,
+              "nativeQueryRef": "Mês"
             }
           ]
         }

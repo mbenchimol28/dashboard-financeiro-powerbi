@@ -25,7 +25,8 @@
                   "Property": "Gasto Médio por Dia"
                 }
               },
-              "queryRef": "fTransacoes.Gasto Médio por Dia"
+              "queryRef": "fTransacoes.Gasto Médio por Dia",
+              "nativeQueryRef": "Gasto Médio por Dia"
             }
           ]
         }

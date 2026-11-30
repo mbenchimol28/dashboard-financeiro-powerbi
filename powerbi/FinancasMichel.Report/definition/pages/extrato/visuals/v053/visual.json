@@ -25,7 +25,8 @@
                   "Property": "estabelecimento"
                 }
               },
-              "queryRef": "fTransacoes.estabelecimento"
+              "queryRef": "fTransacoes.estabelecimento",
+              "nativeQueryRef": "estabelecimento"
             },
             {
               "field": {
@@ -38,7 +39,8 @@
                   "Property": "Meses com Gasto"
                 }
               },
-              "queryRef": "fTransacoes.Meses com Gasto"
+              "queryRef": "fTransacoes.Meses com Gasto",
+              "nativeQueryRef": "Meses com Gasto"
             },
             {
               "field": {
@@ -51,7 +53,8 @@
                   "Property": "Média por Mês"
                 }
               },
-              "queryRef": "fTransacoes.Média por Mês"
+              "queryRef": "fTransacoes.Média por Mês",
+              "nativeQueryRef": "Média por Mês"
             },
             {
               "field": {
@@ -64,7 +67,8 @@
                   "Property": "Despesas"
                 }
               },
-              "queryRef": "fTransacoes.Despesas"
+              "queryRef": "fTransacoes.Despesas",
+              "nativeQueryRef": "Despesas"
             }
           ]
         }

@@ -25,7 +25,8 @@
                   "Property": "Resultado"
                 }
               },
-              "queryRef": "fTransacoes.Resultado"
+              "queryRef": "fTransacoes.Resultado",
+              "nativeQueryRef": "Resultado"
             }
           ]
         }

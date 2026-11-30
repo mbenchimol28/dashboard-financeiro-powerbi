@@ -26,7 +26,8 @@
                 }
               },
               "queryRef": "fTransacoes.Mês",
-              "active": true
+              "active": true,
+              "nativeQueryRef": "Mês"
             }
           ]
         },
@@ -43,7 +44,8 @@
                   "Property": "natureza"
                 }
               },
-              "queryRef": "fTransacoes.natureza"
+              "queryRef": "fTransacoes.natureza",
+              "nativeQueryRef": "natureza"
             }
           ]
         },
@@ -60,7 +62,8 @@
                   "Property": "Despesas"
                 }
               },
-              "queryRef": "fTransacoes.Despesas"
+              "queryRef": "fTransacoes.Despesas",
+              "nativeQueryRef": "Despesas"
             }
           ]
         }

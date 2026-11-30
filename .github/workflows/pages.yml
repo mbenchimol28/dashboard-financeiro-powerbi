@@ -25,7 +25,9 @@ jobs:
         with:
           persist-credentials: false
       - uses: actions/configure-pages@v5
-      - run: git archive --format=zip --output=site/power-bi.zip HEAD README.md LICENSE powerbi
+      - run: |
+          git archive --format=zip --output="$RUNNER_TEMP/financas.zip" HEAD README.md LICENSE RELATORIO.md gerar_dados.py powerbi prints
+          python3 tools/package_powerbi.py "$RUNNER_TEMP/financas.zip" site/power-bi.zip
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

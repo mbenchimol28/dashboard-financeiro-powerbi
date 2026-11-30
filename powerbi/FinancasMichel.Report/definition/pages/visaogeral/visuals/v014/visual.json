@@ -26,7 +26,8 @@
                 }
               },
               "queryRef": "fTransacoes.fluxo",
-              "active": true
+              "active": true,
+              "nativeQueryRef": "fluxo"
             }
           ]
         },
@@ -43,7 +44,8 @@
                   "Property": "Fluxo Líquido"
                 }
               },
-              "queryRef": "fTransacoes.Fluxo Líquido"
+              "queryRef": "fTransacoes.Fluxo Líquido",
+              "nativeQueryRef": "Fluxo Líquido"
             }
           ]
         }

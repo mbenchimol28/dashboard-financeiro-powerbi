@@ -26,7 +26,8 @@
                 }
               },
               "queryRef": "dCalendario.Date",
-              "active": true
+              "active": true,
+              "nativeQueryRef": "Date"
             }
           ]
         },
@@ -43,7 +44,8 @@
                   "Property": "conta"
                 }
               },
-              "queryRef": "dContas.conta"
+              "queryRef": "dContas.conta",
+              "nativeQueryRef": "conta"
             }
           ]
         },
@@ -60,7 +62,8 @@
                   "Property": "Saldo Acumulado"
                 }
               },
-              "queryRef": "fTransacoes.Saldo Acumulado"
+              "queryRef": "fTransacoes.Saldo Acumulado",
+              "nativeQueryRef": "Saldo Acumulado"
             }
           ]
         }

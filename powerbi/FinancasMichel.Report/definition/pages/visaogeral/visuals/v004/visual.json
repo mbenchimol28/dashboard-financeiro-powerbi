@@ -3,9 +3,9 @@
   "name": "v004",
   "position": {
     "x": 836,
-    "y": 62,
+    "y": 58,
     "z": 3000,
-    "height": 60,
+    "height": 76,
     "width": 210
   },
   "visual": {
@@ -26,7 +26,8 @@
                 }
               },
               "queryRef": "fTransacoes.grupo",
-              "active": true
+              "active": true,
+              "nativeQueryRef": "grupo"
             }
           ]
         }

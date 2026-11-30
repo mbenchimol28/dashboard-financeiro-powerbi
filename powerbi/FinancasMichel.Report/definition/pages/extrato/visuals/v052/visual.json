@@ -26,7 +26,8 @@
                 }
               },
               "queryRef": "fTransacoes.tipo",
-              "active": true
+              "active": true,
+              "nativeQueryRef": "tipo"
             }
           ]
         }

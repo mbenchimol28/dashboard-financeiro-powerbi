@@ -25,7 +25,8 @@
                   "Property": "Custo Recorrente por Mês"
                 }
               },
-              "queryRef": "fTransacoes.Custo Recorrente por Mês"
+              "queryRef": "fTransacoes.Custo Recorrente por Mês",
+              "nativeQueryRef": "Custo Recorrente por Mês"
             }
           ]
         }

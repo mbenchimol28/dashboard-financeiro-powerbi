@@ -25,7 +25,8 @@
                   "Property": "Receitas"
                 }
               },
-              "queryRef": "fTransacoes.Receitas"
+              "queryRef": "fTransacoes.Receitas",
+              "nativeQueryRef": "Receitas"
             }
           ]
         }

@@ -25,7 +25,8 @@
                   "Property": "% no Cartão"
                 }
               },
-              "queryRef": "fTransacoes.% no Cartão"
+              "queryRef": "fTransacoes.% no Cartão",
+              "nativeQueryRef": "% no Cartão"
             }
           ]
         }

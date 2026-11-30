@@ -25,7 +25,8 @@
                   "Property": "Gasto no Cartão"
                 }
               },
-              "queryRef": "fTransacoes.Gasto no Cartão"
+              "queryRef": "fTransacoes.Gasto no Cartão",
+              "nativeQueryRef": "Gasto no Cartão"
             }
           ]
         }

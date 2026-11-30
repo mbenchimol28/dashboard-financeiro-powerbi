@@ -25,7 +25,8 @@
                   "Property": "% Custos Fixos"
                 }
               },
-              "queryRef": "fTransacoes.% Custos Fixos"
+              "queryRef": "fTransacoes.% Custos Fixos",
+              "nativeQueryRef": "% Custos Fixos"
             }
           ]
         }

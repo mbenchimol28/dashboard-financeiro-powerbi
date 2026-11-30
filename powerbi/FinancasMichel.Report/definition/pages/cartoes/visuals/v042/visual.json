@@ -25,7 +25,8 @@
                   "Property": "Maior Uso do Limite"
                 }
               },
-              "queryRef": "fTransacoes.Maior Uso do Limite"
+              "queryRef": "fTransacoes.Maior Uso do Limite",
+              "nativeQueryRef": "Maior Uso do Limite"
             }
           ]
         }

@@ -2,6 +2,8 @@
 
 Painel que reúne duas contas correntes e dois cartões de crédito num lugar só. Ele responde quanto entra, quanto sai, para onde vai o dinheiro e quanto sobra por mês.
 
+[Versão para celular](https://mbenchimol28.github.io/dashboard-financeiro-powerbi/)
+
 > Os dados deste repositório são fictícios. O painel foi montado com meus extratos e faturas reais, mas para publicar eu escrevi um gerador de dados com o mesmo formato e as mesmas regras, e troquei a fonte. Nomes de empresas, valores e a pessoa são inventados.
 
 ![Visão geral](prints/1-visao-geral.png)
@@ -65,9 +67,9 @@ O gerador simula salário, contas fixas, gastos variáveis e eventuais, transfer
 
 O [pacote Power BI para download](https://mbenchimol28.github.io/dashboard-financeiro-powerbi/power-bi.zip) inclui o layout original, o layout de telefone e a base fictícia embutida. Extraia o pacote, abra `powerbi/FinancasMichel.pbip` e selecione **Atualizar**.
 
-Para trabalhar diretamente com os CSVs do repositório:
-
 O projeto inclui layouts de telefone para as cinco páginas, com filtros, cartões e gráficos reorganizados em coluna. Use o seletor de layout no Power BI Desktop para conferir a versão vertical.
+
+Para trabalhar diretamente com os CSVs do repositório:
 
 1. Baixe o repositório e abra `powerbi/FinancasMichel.pbip` no Power BI Desktop.
 2. Vá em **Transformar dados > Editar parâmetros** e troque **PastaDados** pelo caminho da pasta `powerbi` no seu computador, terminando com `\`.
